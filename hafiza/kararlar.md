@@ -8,12 +8,13 @@
 - Birden çok video analizi tek panelde sekmeli verilir; son sekme «Ortak kurallar».
 - Ek video geldikçe kurallar güncellenir (hangi kural kaç videoda).
 - Videolar için deneme klipleri 10 sn.
+- **Format: tüm videolar 16:9 (yatay)** (kullanıcı kararı, 2026-12-20). Görsel promptlar, Canvas boyutu (1280x720) ve altyazı yerleşimi buna göre. 9:16 yalnızca kullanıcı özellikle isterse.
 
 ## Varsayılanlar (kullanıcı belirtmezse)
-- Shorts: **9:16**, yatay video: 16:9. Süre belirtilmezse metin 50–90 sn Shorts (youtubemetin.md).
+- Format **16:9**. Süre belirtilmezse youtubemetin.md'nin «uzun video» kipini kullan: her bölüm ana sorunun başka bir yönünü çözsün; süre belirtilmediyse önce konuya uygun bir süre öner (50–90 sn'lik Shorts varsayımı artık geçerli değil).
 - Seslendirme: ElevenLabs Türkçe (Burcu), hız 1,12 → ~2,9 kelime/sn. Yapay ses olduğu belirtilir.
 - Animasyon: Canvas 2D, `renderAt(t)` saf fonksiyon, 30 fps, sahne zamanları kelime hizalamasından.
-- Altyazı: alt üçte bir, kısa parçalar, aktif kelime vurgulu.
+- Altyazı: alt üçte bir, kısa parçalar, aktif kelime vurgulu (16:9'da tek satıra daha çok kelime sığar, yine de ≤6–7 kelime).
 
 ## Açık sorular
 - Kanal nişi ve adı belirlenmedi (YouTube kanalı planı aşamasında).

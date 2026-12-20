@@ -17,7 +17,7 @@ Türkçe çalış. Bu depo, bir YouTube kanalı için **referans video çözüml
 Akış sırası: **metin tamamlanmadan görsel plan, görsel plan olmadan Canvas yok.** Hazır metin verildiyse sözlerini ve sırasını koru, yalnız görsel planı çıkar.
 
 ## Üretim kuralları (özet)
-- Varsayılan format: Shorts **9:16**, yatay 16:9. Süre yoksa metin 50–90 sn.
+- Format: **her zaman 16:9** (kullanıcı kararı; Canvas 1280x720). Görsel promptlarda «yatay 16:9» yaz. 9:16 yalnız özellikle istenirse. Süre belirtilmediyse konuya uygun süre öner; bölümlü (uzun video) yapı.
 - Sahneler cümleye değil **kelimeye** bağlanır; zamanları TTS kelime hizalamasından al (`araclar/tts_elevenlabs.py`). Ses yoksa süreleri «taslak» işaretle.
 - `renderAt(t)` saf ve deterministik olmalı (tohumlu rastgele); ileri/geri sarmada birikim olmasın. Önizleme, sarma ve render aynı fonksiyonu kullanır.
 - Görsel sonucu söz gelmeden açma. Görüntü ipucunu/eylemi göstersin, söz nedenini anlatsın.

@@ -8,3 +8,8 @@
 ## Dersler
 - v2: görüntü ipucunu (sabit −2 °C) önce gösterip söz açıklayınca sonuç kuralı iyi işledi; sonuç (buzun erimesi) yalnızca son cümlede.
 - Bardak karşılaştırmasında sonucu «donar» kelimesinden önce göstermemek için sağ bardak ancak −6 °C'de donuyor.
+
+**Not (2026-12-20):** v2 (9:16) format kararından önce yapıldı. Kullanıcı kararı: tüm videolar 16:9. v2'nin 16:9 sürümü yapılmadıysa yapılacaklar listesinde.
+
+## Yapılacaklar
+- [ ] tuz v2'yi 16:9 yerleşimle yeniden çiz (sahne koordinatları dikeyden yataya)
