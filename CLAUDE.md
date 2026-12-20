@@ -12,6 +12,7 @@ Türkçe çalış. Bu depo, bir YouTube kanalı için **referans video çözüml
 | Video/kanal bağlantısı, "analiz et", "kural çıkar" | `talimatlar/kanal-cozumle-canvas.md` (bölüm 1–4) | `analiz/NN_ad.md`, sonra `hafiza/kanal_kurallari.md` sayaçları |
 | Konu verildi, "metin yaz", "Shorts" | `talimatlar/youtubemetin.md` | `uretim/<klip>/metin.md` (başlık + seslendirme; kaynak notu ayrı) |
 | Metin onaylandı, "görsel plan" | `talimatlar/Gorsellik.md` | `uretim/<klip>/gorsel_plan.md` + `plan.json` (alıntı + Türkçe prompt) |
+| Render sonrası ses efekti, «sfx» | `talimatlar/Sfx.md` | `uretim/<klip>/sfx.json` + efektli MP4 |
 | "Klip yap / render / önizleme" | `talimatlar/kanal-cozumle-canvas.md` (bölüm 5–7) | `uretim/<klip>/` (index.html, clip.js, voice.mp3, mp4) |
 
 Akış sırası: **metin tamamlanmadan görsel plan, görsel plan olmadan Canvas yok.** Hazır metin verildiyse sözlerini ve sırasını koru, yalnız görsel planı çıkar.
