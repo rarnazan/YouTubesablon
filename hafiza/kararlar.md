@@ -31,3 +31,4 @@
 ## YouTube başlığı (kullanıcı seçimi, 2026-12-20) — tuvalet bekleme videosu
 - **«Tuvalet Sırası: Beynin Zamanı Uzatan 3 Hilesi»** (45 karakter). Aday olarak elenenler: «İçerideki Kişi Neden Hiç Çıkmayacakmış Gibi Gelir?» (önerilen), «Tuvalet Kapısının Önünde Zaman Neden Yavaşlar?», «Beklerken 2 Dakika Neden 30 Dakika Gibi Gelir?».
 - Başlık "3 hile" diyor; videoda tam 3 hile (kapı bilgi vermez, saate bakmak, acele) var — tutarlı. Thumbnail (2/30 dakika) başlıkla aynı sayıları tekrar etmiyor.
+- Thumbnail güncellemesi: **iki kişi de tuvaletin (WC kapısının) önünde bekliyor** — solda sakin (mavi kazak, «2 DAKİKA»), sağda gergin (sarı kazak, «30 DAKİKA», düşünce baloncuğunda siyah zeminde tuvalette telefon oynayan kişi).
