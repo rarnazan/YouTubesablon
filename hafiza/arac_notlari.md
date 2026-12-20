@@ -15,3 +15,6 @@
 - Altyazı tek satır sığmazsa cümleyi ≤4–5 kelimelik parçalara böl.
 - Render çok hızlı bittiği için canlı panelde ara güncelleme düşmeyebilir; yine de başlangıç + bitiş yazılır (bkz. render_paneli.md).
 - `tts_elevenlabs.py "$(cat seslendirme.txt)" ses 1.08 <voice_id>` uzun metinde de tek çağrıda çalıştı (3600 karakter, ~206 sn, hata yok). Hesaptaki seslere `GET /v1/voices` ile, paylaşılan kütüphaneye `/v1/shared-voices?search=` ile bakılır.
+- `araclar/render_pipe.js <index.html> <voice.mp3> <out.mp4> <ilerleme_klasörü>`: uzun videoda kareleri diske yazmadan ffmpeg'e akıtır (6200 kare 94 sn, ~65 kare/sn). Sayfa global `DUR`, `renderAt(ctx,t)` ve canvas `#cv` sağlamalı. Panele preview.txt kopyalamak çok token tuttuğu için ara güncellemelerde yalnız yüzde/kare/log yazıldı.
+- Canlı panelde büyük «Kalan ≈» geri sayımı eklendi (yüzdeden hesaplanır).
+- Emoji glifleri headless Chromium'da çizilmiyor; yüz/göz ikonlarını Canvas ile çiz.

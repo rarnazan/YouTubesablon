@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Tuvalet kapısının önünde zaman neden yavaşlar? · Canvas video</title>
+<meta name="claude:search" content="Canvas 2D ile çizilmiş, Türkçe seslendirmeli yaklaşık 3,5 dakikalık animasyon video: tuvalet kapısı önünde beklerken zamanın neden uzun hissedildiği. Oynat, duraklat, zaman çubuğu, 55 sahnelik tablo ve altyazı vardır. Eğitici açıklayıcı video gibi görünür.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f4efe8;--card:#fffdf9;--ink:#2b2622;--mut:#6f655a;--line:#e2d9cc;--acc:#b5483a;--acc2:#2f6f8f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+header{padding:14px 20px 4px}h1{font-size:18px;margin:0}.sub{color:var(--mut);font-size:13px}
+main{max-width:1060px;margin:0 auto;padding:12px 20px 24px;display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+canvas{width:100%;aspect-ratio:16/9;display:block;border-radius:8px;background:#000}
+.tl{position:relative;height:34px;margin-top:8px;cursor:pointer;touch-action:none}
+.bar{position:absolute;left:0;right:0;top:12px;height:10px;border-radius:5px;background:var(--line);overflow:hidden}.fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--acc)}
+.sd{position:absolute;top:6px;width:1px;height:22px;background:var(--acc2);opacity:.35}.head{position:absolute;top:4px;width:4px;height:26px;margin-left:-2px;background:var(--ink);border-radius:2px}
+.ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff;min-width:100px}.time{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mut)}
+h2{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+.tw{max-height:360px;overflow:auto}table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}th{font-size:12px;color:var(--mut);position:sticky;top:0;background:var(--card)}
+tr.on td{background:#f6e3de}tr{cursor:pointer}.note{font-size:12.5px;color:var(--mut)}.err{color:#a0522d;font-size:13px;display:none}
+</style>
+</head>
+<body>
+<header><h1>Tuvalet kapısının önünde zaman neden yavaşlar? · Canvas video</h1><div class="sub">16:9 · 55 sahne · yapay ses (ElevenLabs, Ramazan) · sahneler sesin kelime hizalamasına bağlı</div></header>
+<main>
+<section class="card">
+<canvas id="cv" width="1280" height="720" aria-label="Animasyon video"></canvas>
+<div class="tl" id="tl"><div class="bar"><div class="fill" id="fill"></div></div><div class="head" id="head"></div></div>
+<div class="ctrl"><button class="p" id="play">▶ Oynat</button><button id="rs">⏮</button><button id="mute">🔊 Ses açık</button><span class="time" id="time"></span></div>
+<div class="err" id="err">Ses yüklenemedi; video sessiz oynuyor.</div>
+</section>
+<section class="card"><h2>Sahne tablosu (tıkla → o ana git)</h2><div class="tw"><table id="st"><thead><tr><th>#</th><th>Zaman</th><th>Tetik ifade</th><th>Görselin işi</th></tr></thead><tbody></tbody></table></div></section>
+<section class="card note">Metin ve görsel plan kullanıcı onaylı. Atıflar (Maister, Block-Zakay, Droit-Volet) yayından önce kaynaktan doğrulanmalı; sahne 4 ve 36 temsilidir. Stil geçici (düz vektör).</section>
+</main>
+<audio id="au" src="ses/voice.mp3" preload="auto"></audio>
+<script src="data.js"></script><script src="clip.js"></script>
+<script>
+const cv=document.getElementById('cv'),c=cv.getContext('2d'),au=document.getElementById('au'),$=id=>document.getElementById(id);
+const DUR=SCN[SCN.length-1].e;let t=0,playing=false,last=0;
+const f=x=>Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0');
+SCN.forEach(s=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${s.n}</td><td>${f(s.s)}</td><td>«${s.q}»</td><td>${s.job}</td>`;tr.onclick=()=>seek(s.s);$('st').tBodies[0].appendChild(tr);s.tr=tr;const d=document.createElement('div');d.className='sd';d.style.left=(s.s/DUR*100)+'%';$('tl').appendChild(d)});
+function draw(){renderAt(c,t);$('fill').style.width=(t/DUR*100)+'%';$('head').style.left=(t/DUR*100)+'%';$('time').textContent=f(t)+' / '+f(DUR);const i=sceneAt(t);SCN.forEach((s,k)=>s.tr.classList.toggle('on',k===i))}
+function seek(x){t=Math.max(0,Math.min(DUR-.01,x));au.currentTime=t;draw()}
+function tick(ts){if(playing){const dt=(ts-last)/1000;last=ts;t=au.paused||au.error?t+dt:au.currentTime;if(t>=DUR){t=DUR-.01;playing=false;au.pause();$('play').textContent='▶ Oynat'}draw();}requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(playing){playing=false;au.pause();$('play').textContent='▶ Oynat'}else{if(t>=DUR-.05)seek(0);playing=true;last=performance.now();au.currentTime=t;au.play().catch(()=>{});$('play').textContent='⏸ Duraklat'}};
+$('rs').onclick=()=>seek(0);$('mute').onclick=()=>{au.muted=!au.muted;$('mute').textContent=au.muted?'🔇 Ses kapalı':'🔊 Ses açık'};
+au.onerror=()=>{$('err').style.display='block'};
+let drag=false;const tl=$('tl');const pos=e=>{const r=tl.getBoundingClientRect();seek((e.clientX-r.left)/r.width*DUR)};tl.onpointerdown=e=>{drag=true;tl.setPointerCapture(e.pointerId);pos(e)};tl.onpointermove=e=>{if(drag)pos(e)};tl.onpointerup=()=>drag=false;
+document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();$('play').click()}if(e.code==='ArrowRight')seek(t+5);if(e.code==='ArrowLeft')seek(t-5)});
+draw();requestAnimationFrame(tick);
+</script>
+</body>
+</html>
