@@ -21,3 +21,9 @@ Kaynak: `../analiz/01..03`. Sayaç = kuralın görüldüğü video sayısı / in
 
 ## Üretimde nasıl kullanılır
 Yeni klipte uygulanan kuralları `uretim_gunlugu.md` satırında belirt (ör. «R1, R2, R3, R5»). Bir kural işe yaramadıysa not düş ve sayacı yorumla, silme.
+
+## SFX adayları (3 video, `analiz/04_sfx.md`; hepsi aday — ölçüm yalnız konuşmasız aralıklarda)
+- S1 Anlatım kesintisiz (konuşmasız %11–15); efekt konuşma altında yaşar. [3/3]
+- S2 Efekt yoğunluğu değişken (Açlık ≤1/dk, BPD ≈5/dk, Tuz ≤1/dk). [kanal kuralı değil]
+- S3 Sert kesme ↔ efekt eşleşmesi zayıf (0–%20). [kuralı reddedildi]
+- S4 Konuşmanın 17–27 dB altında sürekli zemin (müzik/ambiyans?). [doğrulanmadı]

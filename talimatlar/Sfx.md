@@ -57,3 +57,10 @@ Sonra `tepe` çıktısına bak (≈ 0.3 civarı iyi) ve ortalama/tepe dB'yi `ffm
 
 ## 6. Kullanıcı kararı (2026-12-20)
 İlk render'da SFX yoktu; kullanıcı «eksik: sfx» dedi. Bundan sonra her klipte SFX **varsayılan olarak** bulunur. Arka plan müziği şimdilik istenmedi.
+
+## 7. Referans videolardan gelen bulgular (aday; ayrıntı `analiz/04_sfx.md`)
+- Anlatım kesintisiz; efekt konuşmanın altında/yanında yaşar (konuşmasız aralık %11–15).
+- Efekt yoğunluğu videoya göre değişir: Açlık/Tuz'da ayrık efekt çok az (≤1/dk), BPD'de daha çok (≈5/dk, tık + vuuş).
+- «Her kesmede vuuş» kuralı doğrulanmadı (kesmelerin ≈%0–20'si efektli).
+- Konuşmanın 17–27 dB altında sürekli bir zemin var (müzik/ambiyans olabilir; doğrulanmadı).
+- Bunlar 3 videodan çıkan **adaylar**: kesin kural gibi uygulama; ilk klipte seyrek başla, dinleyip artır.

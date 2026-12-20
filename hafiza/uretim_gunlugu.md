@@ -21,3 +21,4 @@
 - 2026-12-20 · tuvalet-bekleme-16x9 · yayın metni yazıldı (`yayin.md`: başlık, açıklama + 6 bölüm zamanı, hashtag, 16 etiket, yayın öncesi kontrol notları).
 
 - 2026-12-20 · tuvalet-bekleme-16x9: SFX eklendi (≈60 olay + 7 döngü, sentezlenmiş). `uretim/tuvalet-bekleme-16x9/sfx.json`. Dinleme testi yapılmadı. Shorts (9:16, 48 sn) denemesi kullanıcı isteğiyle iptal edildi; yerelde yalnız metin/ses var.
+- 2026-12-20 · analiz/04_sfx.md: 3 referans videodan SFX ölçümü (aday kurallar S1–S4, talimatlar/Sfx.md bölüm 7).
