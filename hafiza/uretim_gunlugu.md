@@ -1,0 +1,10 @@
+# Üretim günlüğü
+
+| Tarih | Klip | Format | Metin/konu | Uygulanan kurallar | Not |
+|---|---|---|---|---|---|
+| 2026-12-20 | `uretim/tuz-klibi-v1-16x9` | 16:9, 10 sn | «Yola atılan tuz buzu neden eritir?» molekül kafesi anlatımı | R1 R2 R3 R5 | Talimat dosyaları (youtubemetin/Gorsellik) olmadan, deneme. Sahne tetikleri kelime hizalamasından. |
+| 2026-12-20 | `uretim/tuz-klibi-v2-9x16` | 9:16, 10 sn | «Tuz buzu ısıtmıyor. Peki nasıl eritiyor?» −2 °C sabit ipucu + eş koşullu iki bardak (%10 tuz ≈ −6 °C) | R1 R2 R3 R5 (+youtubemetin, Görsellik) | v1'den farklı açı. Kaynak notu: %10 NaCl ≈ −6 °C, yayından önce doğrula. Render 3,8 sn. |
+
+## Dersler
+- v2: görüntü ipucunu (sabit −2 °C) önce gösterip söz açıklayınca sonuç kuralı iyi işledi; sonuç (buzun erimesi) yalnızca son cümlede.
+- Bardak karşılaştırmasında sonucu «donar» kelimesinden önce göstermemek için sağ bardak ancak −6 °C'de donuyor.

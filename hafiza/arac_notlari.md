@@ -1,0 +1,16 @@
+# Araç notları (bu ortamda denenmiş, çalışan)
+
+| İş | Araç | Not |
+|---|---|---|
+| Transkript | faster-whisper `small`, int8 (CPU) | `pip install faster-whisper`. `av` sürüm hatası (`metadata_errors`) → sesi wav'a çevirip numpy dizisi ver (`araclar/transkript.py`). 7 dk video ≈ 2–3 dk. |
+| Sahne kesmeleri | ffmpeg `select='gt(scene,0.3)'` | Flaş/dissolve patlamaları peş peşe çıkar → 1,5 sn içindekileri tek küme say. |
+| Kareler | ffmpeg `fps=1/3,scale=320:180,tile=8x8` | Sprite sayfası; panelde CSS background-position ile. 142 tek dosya yerine 3 sayfa. |
+| TTS | ElevenLabs `with-timestamps` | Anahtar gerekmez (proxy). `speed` 0,7–1,2. Türkçe için `eleven_multilingual_v2` + `language_code=tr`. |
+| Render | Playwright (önceden kurulu) + `araclar/render_clip.js` | 300 kare 720x1280 ≈ 4 sn (çok hızlı). `NODE_PATH=$(npm root -g)` gerekebilir. |
+| Birleştirme | ffmpeg libx264 + aac | Sesi 0,3 sn geciktir (`-itsoffset`), `-af apad -t 10`. |
+| Yayın | artifact `publish_files` | Çok dosyalı sayfa için; 140+ tek tek jpeg yerine sprite kullan. Veri tabanlı sayfa: önce yayınla, sonra `declare_capabilities {db:{}}`. |
+
+## Dersler
+- Canvas'ta `renderAt(t)` deterministik olmalı (tohumlu rastgele). Böylece render, sarma ve önizleme aynı kareyi verir.
+- Altyazı tek satır sığmazsa cümleyi ≤4–5 kelimelik parçalara böl.
+- Render çok hızlı bittiği için canlı panelde ara güncelleme düşmeyebilir; yine de başlangıç + bitiş yazılır (bkz. render_paneli.md).

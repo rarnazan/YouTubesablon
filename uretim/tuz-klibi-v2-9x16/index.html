@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>10 sn Canvas klip (9:16): Tuz buzu ısıtmıyor, peki nasıl eritiyor?</title>
+<meta name="claude:search" content="Canvas 2D ile çizilen 10 saniyelik bir animasyon klibi: Türkçe seslendirme, kelimeye bağlı sahneler ve altyazı. Oynat, duraklat, zaman çubuğuyla gezinme ve sahne tablosu var. Kısa eğitim animasyonu, bilim klibi gibi görünür.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f4efe8;--card:#fffdf9;--ink:#2b2622;--mut:#6f655a;--line:#e2d9cc;--acc:#b5483a;--acc2:#2f6f8f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:14px 20px 4px}h1{font-size:18px;margin:0}.sub{color:var(--mut);font-size:13px}
+main{max-width:980px;margin:0 auto;padding:12px 20px 24px;display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+canvas{width:100%;aspect-ratio:9/16;display:block;max-width:420px;margin:0 auto;border-radius:8px;background:#000}
+.tl{position:relative;height:34px;margin-top:8px;cursor:pointer;touch-action:none}
+.tl .bar{position:absolute;left:0;right:0;top:12px;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.tl .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--acc)}
+.tl .sd{position:absolute;top:2px;width:2px;height:30px;background:var(--acc2);opacity:.6}
+.tl .head{position:absolute;top:4px;width:4px;height:26px;margin-left:-2px;background:var(--ink);border-radius:2px}
+.ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff;min-width:100px}
+button:focus-visible,.tl:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.time{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mut)}
+h2{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mut);text-transform:uppercase}
+tr.on td{background:#f6e3de}
+.note{font-size:12px;color:var(--mut)}
+.err{color:#a0522d;font-size:13px;display:none}
+</style>
+</head>
+<body>
+<header>
+<h1>Tuz buzu ısıtmıyor. Peki nasıl eritiyor? · 10 sn, 9:16</h1>
+<div class="sub">Konuşma ve sahneler Canvas 2D ile aynı saatte çalışır. Her sahne, metindeki belirli bir kelimeyle tetiklenir.</div>
+</header>
+<main>
+<section class="card">
+<canvas id="cv" width="720" height="1280" aria-label="10 saniyelik animasyon klip"></canvas>
+<div class="tl" id="tl" role="slider" tabindex="0" aria-label="Zaman" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><div class="bar"><div class="fill" id="fill"></div></div><div class="head" id="head"></div></div>
+<div class="ctrl">
+<button class="p" id="play">▶ Oynat</button><button id="rs" aria-label="Başa al">⏮</button>
+<button id="mute" aria-pressed="false">🔊 Ses açık</button>
+<span class="time" id="time">0:00.0 / 0:10.0</span>
+</div>
+<div class="err" id="err">Ses dosyası yüklenemedi; klip sessiz oynuyor.</div>
+</section>
+<section class="card">
+<h2>Sahne tablosu (tetik → görsel görev)</h2>
+<table id="st"><thead><tr><th>Kare</th><th>Zaman</th><th>Başlangıç ifadesi</th><th>Görselin işi</th></tr></thead><tbody></tbody></table>
+</section>
+<section class="card"><h2>Görsel üretim promptları (Görsellik.md)</h2><div id="prompts"></div></section>
+<section class="card note"><b>Metin:</b> Yola tuz atılınca buz ısınmaz. Tuz, buzun üstündeki ince su filmine karışır. Yüzde on tuzlu su, sıfırda değil, eksi altıda donar. Buz, o yüzden erir.<br>Kurallar: youtubemetin.md (tek fikir, merak boşluğu, eş koşullu karşılaştırma) ve Görsellik.md (görüntü ipucunu gösterir, sonucu söz gelmeden açmaz). Seslendirme yapay ses (TTS). Zamanlar sesin kelime hizalamasından; renkler ve hareket yeni tasarım tercihidir. Kaynak notu: %10 NaCl ≈ −6 °C; yayından önce doğrula.</section>
+</main>
+<audio id="au" src="voice.mp3" preload="auto"></audio>
+<script src="clip.js"></script>
+<script>
+const $=i=>document.getElementById(i),cv=$("cv"),c=cv.getContext("2d"),au=$("au");
+let t=0,playing=false,last=0,muted=false,timer=null;
+const f=(s)=>Math.floor(s/60)+":"+(s%60).toFixed(1).padStart(4,"0");
+const tl=$("tl");
+SC.forEach(s=>{if(s.a>0){const e=document.createElement("div");e.className="sd";e.style.left=s.a/DUR*100+"%";tl.appendChild(e)}});
+const tb=document.querySelector("#st tbody");
+const prm=[];
+fetch("plan.json").then(r=>r.json()).then(P=>{P.forEach(p=>{const r=document.createElement("tr");r.id="r"+p.sahne;r.innerHTML="<td><b></b></td><td></td><td></td><td></td>";
+ r.children[0].firstChild.textContent=p.kare+" · "+p.sahne;r.children[1].textContent=p.sure;r.children[2].textContent="«"+p.baslangic+"»";r.children[3].textContent=p.is;tb.appendChild(r);
+ const d=document.createElement("details");const sm=document.createElement("summary");sm.textContent=p.kare+" görsel promptu";const pp=document.createElement("p");pp.textContent=p.prompt;d.append(sm,pp);document.getElementById("prompts").appendChild(d)});draw()}).catch(()=>{});
+function draw(){renderAt(c,t);$("fill").style.width=t/DUR*100+"%";$("head").style.left=t/DUR*100+"%";$("time").textContent=f(t)+" / 0:10.0";tl.setAttribute("aria-valuenow",t.toFixed(1));
+ SC.forEach(s=>{const e=document.getElementById("r"+s.id);if(e)e.classList.toggle("on",t>=s.a&&t<s.b)})}
+function startAudio(){clearTimeout(timer);const ao=t-OFF;
+ if(ao>=0){try{au.currentTime=ao}catch(e){}au.play().catch(()=>$("err").style.display="block")}
+ else{au.pause();timer=setTimeout(()=>{if(playing){au.currentTime=0;au.play().catch(()=>{})}},-ao*1000)}}
+function tick(now){if(!playing)return;t+=(now-last)/1000;last=now;
+ if(t>=DUR){t=DUR-0.001;draw();pause();return}
+ if(!au.paused&&Math.abs(au.currentTime-(t-OFF))>0.15){t=au.currentTime+OFF}
+ draw();requestAnimationFrame(tick)}
+function play(){if(t>=DUR-0.01)t=0;playing=true;$("play").textContent="⏸ Duraklat";last=performance.now();startAudio();requestAnimationFrame(tick)}
+function pause(){playing=false;clearTimeout(timer);au.pause();$("play").textContent="▶ Oynat"}
+function seek(x){t=Math.max(0,Math.min(DUR-0.001,x));if(playing)startAudio();draw()}
+$("play").onclick=()=>playing?pause():play();$("rs").onclick=()=>seek(0);
+$("mute").onclick=()=>{muted=!muted;au.muted=muted;$("mute").textContent=muted?"🔇 Ses kapalı":"🔊 Ses açık";$("mute").setAttribute("aria-pressed",muted)};
+const pos=e=>{const r=tl.getBoundingClientRect();return Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*DUR};
+let drag=false;tl.onpointerdown=e=>{drag=true;tl.setPointerCapture(e.pointerId);seek(pos(e))};tl.onpointermove=e=>{if(drag)seek(pos(e))};tl.onpointerup=()=>drag=false;
+tl.onkeydown=e=>{if(e.key==="ArrowRight")seek(t+0.5);if(e.key==="ArrowLeft")seek(t-0.5)};
+document.addEventListener("keydown",e=>{if(e.code==="Space"&&!/BUTTON/.test(e.target.tagName)){e.preventDefault();$("play").click()}});
+au.addEventListener("error",()=>$("err").style.display="block");
+draw();
+</script>
+</body>
+</html>

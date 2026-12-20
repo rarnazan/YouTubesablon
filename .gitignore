@@ -1,0 +1,9 @@
+# kaynak videolar ve türevler depoya girmez
+girdi/*
+!girdi/.gitkeep
+*.wav
+**/work/
+**/frames/
+panel/s/
+node_modules/
+.DS_Store

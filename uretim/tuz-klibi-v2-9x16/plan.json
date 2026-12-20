@@ -1,0 +1,34 @@
+[
+ {
+  "kare": "K1",
+  "sahne": "A",
+  "baslangic": "Yola tuz atılınca buz ısınmaz.",
+  "sure": "0,0–2,05 sn",
+  "is": "Somut durumu göster: buzlu yolda tuz serpiliyor, hava −2 °C ve sabit kalıyor. Buzun erimiş hâli henüz gösterilmez.",
+  "prompt": "Kış gecesi, kenarında kar yığını olan asfalt yolun yakın planı. Yolun ortasında yarı saydam açık mavi, çatlaklı, yassı bir buz yaması (yarım yol genişliğinde). Sağ üstten kadraja uzanan koyu siluet bir el, buz yamasının üstüne beyaz tuz taneleri döküyor; taneler havada, yamanın üstüne düşmüş yalnızca birkaç tane var. Sol üstte yuvarlak köşeli açık renk bir kart: büyük koyu mavi yazıyla «−2 °C», üstünde küçük «hava». Sağ arkada sıcak ışıklı bir sokak lambası, havada kar taneleri. Dikey 9:16, düz renkli hafif kâğıt dokulu vektör çizim; gece mavisi, beyaz ve tek sıcak vurgu paleti. Alt üçte bir boş bırakılacak (altyazı için)."
+ },
+ {
+  "kare": "K2",
+  "sahne": "B",
+  "baslangic": "Tuz, buzun üstündeki ince su filmine karışır.",
+  "sure": "2,05–4,6 sn",
+  "is": "Mekanizmayı göster: buz yüzeyindeki ince su filmi büyüteçte görünür, tuz kristalleri filme karışıp iyonlara ayrılır.",
+  "prompt": "Buzun kesit çizimi: alt kısımda açık mavi, çatlaklı buz bloğu, üstünde düz bir yüzey. Kadrajın ortasında yuvarlak, kalın lacivert çerçeveli bir büyüteç penceresi; içinde aynı yüzeyin büyütülmüş hâli: altta açık mavi buz, üstünde belirgin koyu mavi ince bir su filmi, filmin üstünde birkaç beyaz tuz kristali, filmin içinde yeşil artılı ve turuncu eksili küçük daireler (iyonlar). Pencerenin sağ üstünde çizgiyle filme bağlanan «ince su filmi» etiketi. Açık mavi–beyaz zemin. Dikey 9:16, düz renkli hafif kâğıt dokulu vektör çizim; gece mavisi, beyaz ve tek sıcak vurgu paleti. Alt üçte bir boş bırakılacak (altyazı için)."
+ },
+ {
+  "kare": "K3",
+  "sahne": "C",
+  "baslangic": "Yüzde on tuzlu su, sıfırda değil, eksi altıda donar.",
+  "sure": "4,6–7,7 sn",
+  "is": "Eş koşullarda karşılaştır: aynı sıcaklıkta saf su donmuş, %10 tuzlu su sıvı. Sonuç «donar» kelimesinden önce gösterilmez (sağ bardak ancak −6 °C'de donar).",
+  "prompt": "Yan yana iki şeffaf cam bardak, aynı ortamda. Sol bardağın üstünde «saf su» etiketi, içi tamamen donmuş açık mavi-beyaz buz. Sağ bardağın üstünde sarımsı «%10 tuz» etiketi, içi hâlâ sıvı koyu mavi su ve içinde birkaç yeşil artılı, turuncu eksili küçük daire. Bardakların altında yatay bir sıcaklık ölçeği (+4'ten −8'e, ikişer derece aralıklı çentikler), mavi bir «0» işareti ve kırmızı «−6» işareti, imleç 0'ın biraz solunda, imlecin üstünde büyük kırmızı «−3 °C». Sıcak krem zemin. Dikey 9:16, düz renkli hafif kâğıt dokulu vektör çizim; gece mavisi, beyaz ve tek sıcak vurgu paleti. Alt üçte bir boş bırakılacak (altyazı için)."
+ },
+ {
+  "kare": "K4",
+  "sahne": "D",
+  "baslangic": "Buz, o yüzden erir.",
+  "sure": "7,7–10 sn",
+  "is": "K1'in aynı kadrajına dön (geri dönen varlık): sonuç görünür, sıcaklık hâlâ −2 °C.",
+  "prompt": "K1 ile aynı kadraj, aynı yol, aynı sokak lambası ve aynı sol üst kart «−2 °C». Bu kez buz yaması neredeyse tamamen erimiş: yerinde koyu, ıslak, parlayan bir asfalt lekesi ve kenarlarında küçük buz kırıntıları; üstünde dağılmış birkaç tuz tanesi. El yok. Dikey 9:16, düz renkli hafif kâğıt dokulu vektör çizim; gece mavisi, beyaz ve tek sıcak vurgu paleti. Alt üçte bir boş bırakılacak (altyazı için)."
+ }
+]

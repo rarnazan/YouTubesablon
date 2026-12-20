@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Gerçek zamanlı video çözümleme paneli</title>
+<meta name="claude:search" content="Üç eğitim animasyonunun söz–görüntü eşleşmelerini gerçek zamanlı oynatan analiz paneli. Sekmelerle video seçilir; konuşma metni, sahne kareleri, olay kartları ve çıkarılan kurallar zaman çizelgesiyle akar. Ortak kurallar sekmesi hangi kuralın kaç videoda tekrarlandığını gösterir. Video analiz konsolu gibi görünür.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f4efe8;--card:#fffdf9;--ink:#2b2622;--mut:#6f655a;--line:#e2d9cc;--acc:#b5483a;--acc2:#2f6f8f;--ok:#4d7c4a;--no:#a0522d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:14px 20px 0}
+h1{font-size:18px;margin:0}
+.sub{color:var(--mut);font-size:13px}
+.tabs{display:flex;gap:6px;padding:10px 20px 0;flex-wrap:wrap}
+.tabs button{border-radius:99px;padding:6px 14px}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;padding:12px 20px 20px}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.stage{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#ddd}
+.fr{position:absolute;inset:0;transition:opacity .5s;background-repeat:no-repeat}
+.stage video{position:absolute;inset:0;width:100%;height:100%;display:none;object-fit:contain;background:#000}
+.badge{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:2px 8px;border-radius:99px}
+.vt{font-weight:600;margin:10px 0 0}
+.sec{margin:2px 0}
+.cap{font-size:12px;color:var(--mut)}
+.ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+button,select,label.btn{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff;min-width:100px}
+button:focus-visible,select:focus-visible,label.btn:focus-within,.tl:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.time{font-variant-numeric:tabular-nums;color:var(--mut);margin-left:auto}
+.tl{position:relative;height:34px;margin-top:10px;cursor:pointer;touch-action:none}
+.tl .bar{position:absolute;left:0;right:0;top:12px;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.tl .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--acc)}
+.tl .sc{position:absolute;top:6px;width:2px;height:22px;background:var(--acc2);opacity:.7}
+.tl .sd{position:absolute;top:0;width:1px;height:34px;background:#0003}
+.tl .head{position:absolute;top:4px;width:4px;height:26px;margin-left:-2px;background:var(--ink);border-radius:2px}
+.leg{font-size:12px;color:var(--mut);margin-top:2px}
+.leg i{display:inline-block;width:8px;height:12px;background:var(--acc2);vertical-align:-2px;margin-right:4px}
+h2{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+#tr{height:230px;overflow:auto;scroll-behavior:smooth}
+.ln{padding:4px 8px;border-radius:6px;color:var(--mut);cursor:pointer;display:flex;gap:8px}
+.ln b{font-weight:400;font-size:12px;min-width:38px;font-variant-numeric:tabular-nums}
+.ln.on{background:#f6e3de;color:var(--ink)}
+.ln.past{color:#a0958a}
+.ev{min-height:150px}
+.ev dl{margin:0;display:grid;grid-template-columns:70px 1fr;gap:4px 10px}
+.ev dt{color:var(--mut);font-size:12px;padding-top:2px}
+.ev dd{margin:0}
+.ev .t{font-weight:600;font-size:16px;margin-bottom:6px}
+.empty{color:var(--mut)}
+#rules{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+#rules li{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border:1px solid var(--line);border-radius:8px;color:var(--mut);transition:all .25s;font-size:14px}
+#rules li.on{border-color:var(--ok);background:#eaf3e8;color:var(--ink)}
+#rules li .n{margin-left:auto;font-size:12px;white-space:nowrap}
+.right{display:grid;gap:14px;align-content:start}
+.note{font-size:12px;color:var(--mut);padding:0 20px 18px}
+/* ortak */
+#common{display:none;padding:12px 20px 20px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+td.c{text-align:center;white-space:nowrap}
+.y{color:var(--ok);font-weight:700}.x{color:var(--no);font-weight:700}.m{color:var(--mut)}
+.ex{font-size:12px;color:var(--mut)}
+.cnt{font-variant-numeric:tabular-nums;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+@media(max-width:700px){.stats{grid-template-columns:1fr}}
+.stat b{font-size:22px;display:block}
+</style>
+</head>
+<body>
+<header>
+<h1>Gerçek zamanlı çözümleme paneli · 3 TED-Ed animasyonu</h1>
+<div class="sub">Video seç, Oynat'a bas: konuşma, sahne karesi, olay kartı ve devreye giren kurallar saatle birlikte akar. «Ortak kurallar» sekmesi üç videoyu karşılaştırır.</div>
+</header>
+<div class="tabs" role="tablist" id="tabs"></div>
+<main id="player">
+<section class="card">
+<div class="stage" id="stage">
+<div class="fr" id="a" role="img" aria-label="Videodan örneklenmiş sahne karesi"></div><div class="fr" id="b" style="opacity:0"></div>
+<video id="vid" playsinline></video>
+<span class="badge" id="badge">kare: her 3 sn'de bir örnek</span>
+</div>
+<div class="vt" id="vt"></div>
+<div class="sec" id="secname">—</div>
+<div class="cap" id="cap"></div>
+<div class="tl" id="tl" role="slider" aria-label="Zaman" tabindex="0" aria-valuemin="0" aria-valuenow="0">
+<div class="bar"><div class="fill" id="fill"></div></div><div class="head" id="head"></div></div>
+<div class="leg"><i></i>sert kesme kümesi (eşik 0,3) · ince çizgiler bölüm sınırı</div>
+<div class="ctrl">
+<button class="p" id="play">▶ Oynat</button>
+<button id="restart" aria-label="Başa al">⏮</button>
+<select id="speed" aria-label="Hız"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="0.5">0,5×</option></select>
+<label class="btn">Kendi videonu bağla<input type="file" id="file" accept="video/*" hidden></label>
+<span class="time" id="time">0:00</span>
+</div>
+</section>
+<div class="right">
+<section class="card"><h2>Konuşma (transkript)</h2><div id="tr"></div></section>
+<section class="card ev"><h2>Şu anki olay</h2><div id="evbody" class="empty"></div></section>
+<section class="card"><h2>Bu videoda devreye giren kurallar</h2><ul id="rules"></ul></section>
+</div>
+</main>
+<section id="common">
+<div class="card">
+<h2>Ortak kurallar: hangi kural kaç videoda görüldü?</h2>
+<table id="ct"><thead><tr><th>Kural</th><th>Açlık</th><th>BPD</th><th>Tuz</th><th>Sayı</th></tr></thead><tbody></tbody></table>
+<div class="stats" id="stats"></div>
+</div>
+</section>
+<div class="note">Zaman kodları Whisper "small" ile çıkarıldı (±1 sn). Kareler 3 sn aralıklı örneklerdir; 3 sn'den kısa hareket ve ses/müzik senkronu ölçülmedi. Üç video aynı yayıncıdan; kurallar yine de aday kuraldır, kanal geneli için daha çok örnek gerekir.</div>
+<script src="data.js"></script>
+<script>
+const $=i=>document.getElementById(i),fmt=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+const V=DATA.videos,R=DATA.rules;
+let vi=0,D=V[0],t=0,playing=false,speed=1,last=0,useVid=false,cur=-1,front="a";
+const vid=$("vid"),tl=$("tl"),tr=$("tr"),rl=$("rules");
+// tabs
+const tabs=$("tabs");
+V.forEach((v,i)=>{const b=document.createElement("button");b.role="tab";b.textContent=v.short;b.onclick=()=>pick(i);tabs.appendChild(b)});
+const cb=document.createElement("button");cb.role="tab";cb.textContent="Ortak kurallar";cb.onclick=()=>pick(-1);tabs.appendChild(cb);
+function pick(i){
+  pause();useVid=false;vid.style.display="none";vid.removeAttribute("src");$("badge").textContent="kare: her 3 sn'de bir örnek";
+  [...tabs.children].forEach((b,k)=>b.setAttribute("aria-selected",String(k===(i<0?V.length:i))));
+  $("player").style.display=i<0?"none":"";$("common").style.display=i<0?"block":"none";
+  if(i<0)return;
+  vi=i;D=V[i];t=0;cur=-1;build();render(true);
+}
+function build(){
+  $("vt").textContent=D.title;$("cap").textContent="Görsel stil: "+D.style+" · süre "+fmt(D.dur);
+  tl.setAttribute("aria-valuemax",D.dur);
+  tr.innerHTML=D.segs.length?"":"<div class='empty'>Tam transkript depoda tutulmaz. Yerelde üretmek için araclar/transkript.py</div>";D.segs.forEach(s=>{const d=document.createElement("div");d.className="ln";d.innerHTML="<b>"+fmt(s[0])+"</b><span></span>";d.lastChild.textContent=s[2];d.onclick=()=>seek(s[0]);tr.appendChild(d)});
+  tl.querySelectorAll(".sc,.sd").forEach(e=>e.remove());
+  D.cuts.forEach(c=>{const e=document.createElement("div");e.className="sc";e.style.left=c/D.dur*100+"%";tl.appendChild(e)});
+  D.sections.forEach(s=>{const e=document.createElement("div");e.className="sd";e.style.left=s[0]/D.dur*100+"%";tl.appendChild(e)});
+  rl.innerHTML="";R.forEach(r=>{const li=document.createElement("li");li.id=r[0];li.innerHTML="<b>"+r[0]+"</b><span></span><span class='n'></span>";li.children[1].textContent=r[1];
+    li.children[2].textContent=r[2]?r[2]+"/3 videoda":"video başına değişir";rl.appendChild(li)});
+  $("evbody").dataset.k="";
+}
+// frames from sprite sheets
+function frameBg(n){const s=Math.floor(n/64)+1,k=n%64,c=k%8,r=Math.floor(k/8);
+  return {img:"url(s/"+D.id+"_"+s+".jpg)",pos:(c/7*100)+"% "+(r/7*100)+"%"}}
+function setFrame(n){
+  if(n===cur)return;cur=n;const nf=front==="a"?"b":"a",o=$(nf),f=$(front),g=frameBg(n);
+  o.style.backgroundImage=g.img;o.style.backgroundSize="800% 800%";o.style.backgroundPosition=g.pos;
+  o.style.opacity=1;f.style.opacity=0;front=nf;
+}
+function seek(x){t=Math.max(0,Math.min(D.dur,x));if(useVid)vid.currentTime=t;render(true)}
+function render(force){
+  $("fill").style.width=t/D.dur*100+"%";$("head").style.left=t/D.dur*100+"%";
+  $("time").textContent=fmt(t)+" / "+fmt(D.dur);tl.setAttribute("aria-valuenow",Math.floor(t));
+  if(!useVid)setFrame(Math.min(D.frames-1,Math.floor(t/3)));
+  let sec=D.sections[0];D.sections.forEach(s=>{if(t>=s[0])sec=s});$("secname").textContent=fmt(sec[0])+" · "+sec[1];
+  let ci=-1;D.segs.forEach((s,i)=>{if(t>=s[0])ci=i});
+  [...tr.children].forEach((e,i)=>{e.classList.toggle("on",i===ci&&t<D.segs[i][1]+0.5);e.classList.toggle("past",i<ci)});
+  const c=tr.children[ci];if(c&&(force||c.dataset.shown!=="1")){c.dataset.shown="1";tr.scrollTop=c.offsetTop-tr.offsetTop-60}
+  const e=D.events.find(x=>t>=x[0]&&t<x[1]),eb=$("evbody");
+  if(e){if(eb.dataset.k!==String(e[0])){eb.dataset.k=e[0];eb.className="";
+    eb.innerHTML='<div class="t"></div><dl><dt>Zaman</dt><dd></dd><dt>Tetik</dt><dd></dd><dt>Görsel</dt><dd></dd><dt>İşlev</dt><dd></dd></dl>';
+    const dd=eb.querySelectorAll("dd");eb.querySelector(".t").textContent=e[2];
+    dd[0].textContent=fmt(e[0])+"–"+fmt(e[1]);dd[1].textContent=e[3];dd[2].textContent=e[4];dd[3].textContent=e[5]}}
+  else if(eb.dataset.k!=="none"){eb.dataset.k="none";eb.className="empty";eb.textContent="Bu aralık için ayrıntılı olay kaydı yok; anlatı sürüyor."}
+  R.forEach(r=>{const el=$(r[0]);if(el)el.classList.toggle("on",(r[4][D.id]||[]).some(x=>t>=x[0]&&t<x[1]))});
+}
+function tick(now){
+  if(playing){
+    if(useVid){t=vid.currentTime}else{t+=(now-last)/1000*speed}
+    last=now;if(t>=D.dur){t=D.dur;pause()}
+    render();requestAnimationFrame(tick)
+  }
+}
+function play(){if(t>=D.dur)t=0;playing=true;$("play").textContent="⏸ Duraklat";last=performance.now();
+  if(useVid){vid.currentTime=t;vid.playbackRate=speed;vid.play().catch(()=>{})}requestAnimationFrame(tick)}
+function pause(){playing=false;$("play").textContent="▶ Oynat";if(useVid)vid.pause()}
+$("play").onclick=()=>playing?pause():play();
+$("restart").onclick=()=>seek(0);
+$("speed").onchange=e=>{speed=+e.target.value;if(useVid)vid.playbackRate=speed};
+function pos(e){const r=tl.getBoundingClientRect();return Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*D.dur}
+let drag=false;tl.onpointerdown=e=>{drag=true;tl.setPointerCapture(e.pointerId);seek(pos(e))};
+tl.onpointermove=e=>{if(drag)seek(pos(e))};tl.onpointerup=()=>drag=false;
+tl.onkeydown=e=>{if(e.key==="ArrowRight")seek(t+5);if(e.key==="ArrowLeft")seek(t-5)};
+document.addEventListener("keydown",e=>{if(e.code==="Space"&&$("player").style.display!=="none"&&!/BUTTON|SELECT/.test(e.target.tagName)){e.preventDefault();$("play").click()}});
+$("file").onchange=e=>{const f=e.target.files[0];if(!f)return;
+  pause();vid.src=URL.createObjectURL(f);vid.style.display="block";useVid=true;
+  $("badge").textContent="senin videon · "+D.short+" ile eşleştir";vid.onloadedmetadata=()=>{vid.currentTime=t;render(true)}};
+// ortak kurallar
+const tb=document.querySelector("#ct tbody");
+R.forEach(r=>{const tr2=document.createElement("tr");
+  const mark=id=>{const has=(r[4][id]||[]).length>0;return r[2]===0?'<span class="m">—</span>':has?'<span class="y">✓</span>':'<span class="x">✗</span>'};
+  tr2.innerHTML='<td><b></b> <span class="t1"></span><div class="ex"></div></td><td class="c">'+mark("v1")+'</td><td class="c">'+mark("v2")+'</td><td class="c">'+mark("v3")+'</td><td class="c cnt">'+(r[2]?r[2]+"/3":"değişken")+'</td>';
+  tr2.querySelector("b").textContent=r[0];tr2.querySelector(".t1").textContent=r[1];tr2.querySelector(".ex").textContent=r[3];tb.appendChild(tr2)});
+$("stats").innerHTML=V.map(v=>'<div class="card stat"><b>'+(v.cuts.length/v.dur*60).toFixed(1)+'</b>sert kesme kümesi / dk<div class="ex">'+v.short+" · "+v.cuts.length+" küme, "+fmt(v.dur)+"</div></div>").join("");
+pick(0);
+</script>
+</body>
+</html>
