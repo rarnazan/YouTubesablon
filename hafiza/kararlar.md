@@ -29,5 +29,5 @@
 - Kaynak: `uretim/tuvalet-bekleme-16x9/thumbnail/` (studio.html, thumbnail_D_1280x720.png). Vurgu rengi, büyük punto, tek vaat: zaman algısı.
 
 ## YouTube başlığı (kullanıcı seçimi, 2026-12-20) — tuvalet bekleme videosu
-- **«Tuvalet Sırası: Beynin Zamanı Uzatan 3 Hilesi»** (44 karakter). Aday olarak elenenler: «İçerideki Kişi Neden Hiç Çıkmayacakmış Gibi Gelir?» (önerilen), «Tuvalet Kapısının Önünde Zaman Neden Yavaşlar?», «Beklerken 2 Dakika Neden 30 Dakika Gibi Gelir?».
+- **«Tuvalet Sırası: Beynin Zamanı Uzatan 3 Hilesi»** (45 karakter). Aday olarak elenenler: «İçerideki Kişi Neden Hiç Çıkmayacakmış Gibi Gelir?» (önerilen), «Tuvalet Kapısının Önünde Zaman Neden Yavaşlar?», «Beklerken 2 Dakika Neden 30 Dakika Gibi Gelir?».
 - Başlık "3 hile" diyor; videoda tam 3 hile (kapı bilgi vermez, saate bakmak, acele) var — tutarlı. Thumbnail (2/30 dakika) başlıkla aynı sayıları tekrar etmiyor.

@@ -18,3 +18,4 @@
 - 2026-12-20 · tuvalet-bekleme-16x9 · Canvas video yapıldı (55 sahne, clip.js/data.js/index.html) ve render alındı: 3:26,7, 1280x720, 30 fps, 12 MB MP4 (repoya konmadı, >2 MB). Render süresi ≈94 sn (render_pipe.js, kare ffmpeg'e akıtıldı). İlk render'da sahne 53 oku kafadan geçiyordu → düzeltilip yeniden alındı. Ses/altyazı senkronu ve müzik/efekt ölçülmedi.
 - 2026-12-20 · tuvalet-bekleme-16x9 · thumbnail: stüdyo artifact'ı (5 konsept) → kullanıcı D'yi seçti, 30 DAKİKA tarafına «ev kurmuş, elinde telefon» düşünce baloncuğu eklendi; PNG 1280x720 (170 KB).
 - 2026-12-20 · tuvalet-bekleme-16x9 · başlık seçildi: «Tuvalet Sırası: Beynin Zamanı Uzatan 3 Hilesi». Paket: video MP4 + thumbnail + başlık hazır; açıklama/etiket yazılmadı.
+- 2026-12-20 · tuvalet-bekleme-16x9 · yayın metni yazıldı (`yayin.md`: başlık, açıklama + 6 bölüm zamanı, hashtag, 16 etiket, yayın öncesi kontrol notları).
