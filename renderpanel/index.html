@@ -22,6 +22,7 @@ main{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;p
 h2{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
 .title{font-size:17px;font-weight:650}
 .pct{font-size:44px;font-weight:750;font-variant-numeric:tabular-nums;line-height:1.1}
+.cd{font-size:22px;font-weight:650;font-variant-numeric:tabular-nums;color:var(--run);min-height:28px}
 .bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin:8px 0}
 .fill{height:100%;width:0;background:var(--run);transition:width .6s}
 .done .fill{background:var(--ok)}.error .fill{background:var(--err)}
@@ -51,6 +52,7 @@ h2{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)
 <h2>Şu anki iş</h2>
 <div class="title" id="title"></div>
 <div class="pct" id="pct">0%</div>
+<div class="cd" id="cd"></div>
 <div class="bar"><div class="fill" id="fill"></div></div>
 <div class="meta"><span id="frames"></span><span id="elapsed"></span><span id="eta"></span><span id="upd"></span></div>
 <div class="stages" id="stages"></div>
@@ -86,7 +88,7 @@ function render(){
   clearInterval(tickT);const upd=()=>{
     const now=Date.now(),start=x.startedAt||now,end=x.status==="running"?now:(x.updatedAt||now);
     $("elapsed").textContent="geçen "+fmtT((end-start)/1000);
-    if(x.status==="running"&&p>2&&p<100)$("eta").textContent="tahmini kalan "+fmtT((now-start)/1000*(100-p)/p);else $("eta").textContent="";
+    if(x.status==="running"&&p>2&&p<100){const rem=(now-start)/1000*(100-p)/p;$("eta").textContent="tahmini kalan "+fmtT(rem);$("cd").textContent="⏳ Kalan ≈ "+fmtT(rem)}else{$("eta").textContent="";$("cd").textContent=x.status==="done"?"✅ Tamamlandı":x.status==="error"?"⚠️ Hata":x.status==="running"?"⏳ Hesaplanıyor…":""}
     const age=(now-(x.updatedAt||now))/1000;$("upd").textContent=x.status==="running"?("son güncelleme "+fmtT(age)+" önce"):"";
     $("dot").className="dot "+(x.status==="running"?(age>90?"stale":"live"):"");
     $("conn").textContent=x.status==="running"?(age>90?"güncelleme gelmiyor olabilir":"canlı"):(x.status==="done"?"tamamlandı":x.status==="error"?"hata":"");
