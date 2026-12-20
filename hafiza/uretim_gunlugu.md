@@ -19,3 +19,5 @@
 - 2026-12-20 · tuvalet-bekleme-16x9 · thumbnail: stüdyo artifact'ı (5 konsept) → kullanıcı D'yi seçti, 30 DAKİKA tarafına «ev kurmuş, elinde telefon» düşünce baloncuğu eklendi; PNG 1280x720 (170 KB).
 - 2026-12-20 · tuvalet-bekleme-16x9 · başlık seçildi: «Tuvalet Sırası: Beynin Zamanı Uzatan 3 Hilesi». Paket: video MP4 + thumbnail + başlık hazır; açıklama/etiket yazılmadı.
 - 2026-12-20 · tuvalet-bekleme-16x9 · yayın metni yazıldı (`yayin.md`: başlık, açıklama + 6 bölüm zamanı, hashtag, 16 etiket, yayın öncesi kontrol notları).
+
+- 2026-12-20 · tuvalet-bekleme-16x9: SFX eklendi (≈60 olay + 7 döngü, sentezlenmiş). `uretim/tuvalet-bekleme-16x9/sfx.json`. Dinleme testi yapılmadı. Shorts (9:16, 48 sn) denemesi kullanıcı isteğiyle iptal edildi; yerelde yalnız metin/ses var.

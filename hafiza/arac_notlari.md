@@ -18,3 +18,8 @@
 - `araclar/render_pipe.js <index.html> <voice.mp3> <out.mp4> <ilerleme_klasörü>`: uzun videoda kareleri diske yazmadan ffmpeg'e akıtır (6200 kare 94 sn, ~65 kare/sn). Sayfa global `DUR`, `renderAt(ctx,t)` ve canvas `#cv` sağlamalı. Panele preview.txt kopyalamak çok token tuttuğu için ara güncellemelerde yalnız yüzde/kare/log yazıldı.
 - Canlı panelde büyük «Kalan ≈» geri sayımı eklendi (yüzdeden hesaplanır).
 - Emoji glifleri headless Chromium'da çizilmiyor; yüz/göz ikonlarını Canvas ile çiz.
+
+## SFX (ses efekti)
+- ElevenLabs anahtarı `sound_generation` iznine sahip değil (401). Efektler `araclar/sfx_uret.py` ile numpy'dan sentezlenir; olaylar klibin `sfx.json` dosyasında (`events`: [sn, tür, kazanç], `loops`: tik-tak/kalp atışı). Türler: tick tock swish pop ding bip clunk blip thump lubdub riser chime.
+- Çalıştır: `python3 araclar/sfx_uret.py <sfx.json> <voice.mp3> <video.mp4> <çıktı.mp4>` — video yeniden kodlanmaz, yalnız ses karışımı değişir (saniyeler sürer).
+- SFX kazançları sese göre düşük tutulur (SFX ort. ≈ −37 dB, ses ≈ −15 dB). Dinlenerek ayarlanmadı; kullanıcı geri bildirimine göre kazanç/tür değiştir.
