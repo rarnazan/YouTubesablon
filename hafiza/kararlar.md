@@ -25,5 +25,5 @@
 - Uzun video hızı: 1,08 (≈2,5 kelime/sn). 511 kelime = 3:26.
 
 ## Thumbnail (kullanıcı seçimi, 2026-12-20) — tuvalet bekleme videosu
-- Konsept **D · İki saat**: sol yarı «2 DAKİKA» (içerideki sakin kişi, mavi kazak), sağ yarı «30 DAKİKA» (bekleyen, endişeli, kırmızı-turuncu vurgu `#ff5a3c`). Kullanıcı isteği: 30 dakikalık tarafa **düşünce baloncuğu**: içerideki kişi tuvalete ev kurmuş, elinde telefon (koltuk, lamba, halı, saksı, tablo).
+- Konsept **D · İki saat**: sol yarı «2 DAKİKA» (içerideki sakin kişi, mavi kazak), sağ yarı «30 DAKİKA» (bekleyen, endişeli, kırmızı-turuncu vurgu `#ff5a3c`). Kullanıcı isteği: 30 dakikalık tarafa **düşünce baloncuğu**: içerideki kişi tuvaletin üstünde oturuyor, elinde telefon; tuvalet sahnesi: fayans duvar, lamba, halı, saksı, tablo, tuvalet kâğıdı.
 - Kaynak: `uretim/tuvalet-bekleme-16x9/thumbnail/` (studio.html, thumbnail_D_1280x720.png). Vurgu rengi, büyük punto, tek vaat: zaman algısı.
