@@ -23,3 +23,7 @@
 ## Ses (kullanıcı kararı, 2026-12-20)
 - Seslendirme sesi: ElevenLabs hesabındaki **«Ramazan»** (klonlanmış, Türkçe) — `CPS2Dw63aVtqRvprgFMi` (hesapta aynı adlı ikinci bir ses `3WeaU5BpDomRQyPiSMP1` var; kullanıcı ilkini seçti). Burcu artık varsayılan değil. **Kullanıcı: «Bir daha sesi sorma, bununla yap»** → her videoda bu ses kullanılır, ses sorulmaz.
 - Uzun video hızı: 1,08 (≈2,5 kelime/sn). 511 kelime = 3:26.
+
+## Thumbnail (kullanıcı seçimi, 2026-12-20) — tuvalet bekleme videosu
+- Konsept **D · İki saat**: sol yarı «2 DAKİKA» (içerideki sakin kişi, mavi kazak), sağ yarı «30 DAKİKA» (bekleyen, endişeli, kırmızı-turuncu vurgu `#ff5a3c`). Kullanıcı isteği: 30 dakikalık tarafa **düşünce baloncuğu**: içerideki kişi tuvalete ev kurmuş, elinde telefon (koltuk, lamba, halı, saksı, tablo).
+- Kaynak: `uretim/tuvalet-bekleme-16x9/thumbnail/` (studio.html, thumbnail_D_1280x720.png). Vurgu rengi, büyük punto, tek vaat: zaman algısı.

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Thumbnail stüdyosu · Tuvalet kapısı videosu</title>
+<meta name="claude:search" content="YouTube thumbnail (küçük resim) tasarım stüdyosu: 5 konsept, düzenlenebilir yazı satırları, vurgu rengi, saat ve soru işareti seçenekleri, canlı 16:9 önizleme, küçük boyut denemesi ve seçimi kaydetme. Tuvalet kapısı önünde bekleme videosu için.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#f4efe8;--card:#fffdf9;--ink:#2b2622;--mut:#6f655a;--line:#e2d9cc;--acc:#b5483a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+header{padding:14px 20px 4px}h1{font-size:18px;margin:0}.sub{color:var(--mut);font-size:13px}
+main{max-width:1180px;margin:0 auto;padding:12px 20px 28px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px;align-items:start}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+canvas#cv{width:100%;aspect-ratio:16/9;display:block;border-radius:8px;background:#ddd}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}button.pri{background:#3f9b5a;border-color:#3f9b5a;color:#fff;font-weight:650}
+label{display:block;font-size:12px;color:var(--mut);margin:10px 0 3px;text-transform:uppercase;letter-spacing:.04em}
+input[type=text]{width:100%;font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.sw{width:32px;height:32px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0}.sw.on{box-shadow:0 0 0 3px var(--ink)}
+.small{display:flex;gap:12px;align-items:flex-end;margin-top:10px;color:var(--mut);font-size:12px}.small canvas{border-radius:4px;display:block}
+#msg{font-size:13px;color:#3f9b5a;min-height:20px;margin-top:8px}.note{font-size:12.5px;color:var(--mut);margin-top:8px}
+</style>
+</head>
+<body>
+<header><h1>Thumbnail stüdyosu · Tuvalet kapısının önünde zaman neden yavaşlar?</h1><div class="sub">1280×720 · konsepti seç, yazıyı değiştir, beğendiğini kaydet; ben son PNG'yi hazırlayıp gönderirim.</div></header>
+<main>
+<section class="card">
+<div class="chips" id="cons"></div>
+<canvas id="cv" width="1280" height="720"></canvas>
+<div class="small"><span>Telefonda görünüşü:</span><canvas id="s1" width="168" height="94"></canvas><canvas id="s2" width="120" height="68"></canvas><span>(küçükken de okunuyor mu?)</span></div>
+</section>
+<aside class="card">
+<label>Yazı 1 (en büyük)</label><input type="text" id="t1" maxlength="22">
+<label>Yazı 2</label><input type="text" id="t2" maxlength="22">
+<label>Yazı 3 (küçük)</label><input type="text" id="t3" maxlength="26">
+<label>Vurgu rengi</label><div class="row" id="sws"></div>
+<label>Ekstralar</label>
+<div class="row"><button id="bClock" class="on">Saat</button><button id="bQ" class="on">Soru işareti</button><button id="bGlow" class="on">Parlama</button><button id="bFace" class="on">Endişeli yüz</button></div>
+<div class="row" style="margin-top:14px"><button class="pri" id="save">Bu thumbnail'i seç ve kaydet</button></div>
+<div id="msg"></div>
+<div class="note">Kaydettikten sonra sohbete "seçtim" yaz. Yazıyı ve rengi değiştirdiysen o hâliyle kaydedilir. Başlıktaki vaat (zaman neden uzar?) ile thumbnail'in sorusu aynı şeyi işaret etmeli.</div>
+</aside>
+</main>
+<script src="data.js"></script><script src="clip.js"></script>
+<script>
+const $=id=>document.getElementById(id),cv=$('cv'),cx=cv.getContext('2d');
+const CONS=[
+ {id:'A',n:'A · Kapı önünde',t:['NEDEN','ÇIKMIYOR?','kapının önünde zaman durur']},
+ {id:'B',n:'B · Dev saat',t:['ZAMAN','NEDEN','YAVAŞLAR?']},
+ {id:'C',n:'C · Soru işareti',t:['HİÇ ÇIKMAZ','MI?','kapı hâlâ kapalı']},
+ {id:'D',n:'D · İki saat',t:['2 DK mı?','30 DK mı?','aynı bekleyiş, iki saat']},
+ {id:'E',n:'E · Dolu göstergesi',t:['HÂLÂ','İÇERİDE?','yeşil değil, kırmızı']}];
+const COLS=['#e8b230','#ff5a3c','#4cc9f0','#7bd88f','#ffffff'];
+let st={con:'A',acc:0,clock:true,q:true,glow:true,face:true,txt:{}};
+CONS.forEach(k=>{st.txt[k.id]=k.t.slice()});
+try{const s=JSON.parse(localStorage.getItem('thumbSt')||'null');if(s)st=Object.assign(st,s)}catch(e){}
+function fit(c,s,maxW,size){c.font=`900 ${size}px ${FONT}`;const w=c.measureText(s).width;return w>maxW?size*maxW/w:size}
+function big(c,s,x,y,maxW,size,fill,align='left',lw=16){if(!s)return;size=fit(c,s,maxW,size);c.font=`900 ${size}px ${FONT}`;c.textAlign=align;c.textBaseline='middle';c.lineJoin='round';c.strokeStyle=INK;c.lineWidth=lw;c.strokeText(s,x,y);c.fillStyle=fill;c.fillText(s,x,y);return size}
+function glow(c,on,col){if(on){c.shadowColor=col;c.shadowBlur=40}else c.shadowBlur=0}
+function draw(c,o){
+ const A=COLS[o.acc],T=o.txt[o.con];c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.shadowBlur=0;c.clearRect(0,0,1280,720);
+ const rays=(x,y,col)=>{c.save();c.globalAlpha=.16;c.fillStyle=col;for(let i=0;i<14;i++){const a=i*Math.PI/7;c.beginPath();c.moveTo(x,y);c.arc(x,y,1500,a,a+.17);c.closePath();c.fill()}c.restore()};
+ const face=o.face?'worry':'neutral';
+ if(o.con==='A'){c.fillStyle='#f6e7b8';c.fillRect(0,0,1280,720);rays(800,420,'#fff');c.fillStyle='#d9c79f';c.fillRect(0,650,1280,70);line(c,[[0,650],[1280,650]],6);
+  door(c,800,660,1.05,{ind:'red'});person(c,360,685,1.05,{pose:'tense',mood:face,t:.3,look:1});
+  if(o.clock)clock(c,1130,490,95,4,{sec:1});if(o.q)qmark(c,570,470,190,1,RED);
+  big(c,T[0],60,90,1160,140,'#fff');big(c,T[1],60,235,1160,170,A);big(c,T[2],60,335,900,42,'#fff','left',10)}
+ else if(o.con==='B'){c.fillStyle='#233456';c.fillRect(0,0,1280,720);rays(900,380,'#6aa3c8');
+  glow(c,o.glow,A);if(o.clock)clock(c,910,380,310,3.4,{sec:2.2});else circ(c,910,380,310,'#fffaf0',8);c.shadowBlur=0;
+  c.fillStyle='#c9b98f';c.fillRect(0,650,1280,70);person(c,300,700,.85,{pose:'tense',mood:face,t:.3,look:1});
+  big(c,T[0],50,105,600,150,'#fff');big(c,T[1],50,235,600,125,A);big(c,T[2],50,350,600,125,'#fff');if(o.q)qmark(c,640,560,150,1,A)}
+ else if(o.con==='C'){c.fillStyle='#e8d9b0';c.fillRect(0,0,1280,720);rays(330,430,'#fff');
+  c.fillStyle='#d9c79f';c.fillRect(0,650,1280,70);line(c,[[0,650],[1280,650]],6);
+  if(o.q){c.save();glow(c,o.glow,A);qmark(c,300,420,640,1,A);c.restore()}
+  door(c,990,670,1.2,{ind:'red'});person(c,690,690,.95,{pose:'tense',mood:face,t:.3,look:1});if(o.clock)clock(c,1190,390,60,7);
+  big(c,T[0],50,90,1180,150,'#fff');big(c,T[1],50,230,500,150,A);big(c,T[2],50,690,600,40,'#fff','left',10)}
+ else if(o.con==='D'){c.fillStyle='#cfe3e8';c.fillRect(0,0,640,720);c.fillStyle='#f6e7b8';c.fillRect(640,0,640,720);c.fillStyle='#d9c79f';c.fillRect(640,650,640,70);c.fillStyle='#b9d1d8';c.fillRect(0,650,640,70);line(c,[[0,650],[1280,650]],6);box(c,636,0,10,720,0,INK,0);
+  person(c,300,690,1.25,{shirt:'#6aa3c8',pose:'lean',mood:'calm',t:.3});person(c,1100,690,1.15,{pose:'tense',mood:face,t:.3,look:-1});
+  {const bx=830,by=295,k=.9,cl=[[0,0,120],[-110,10,85],[110,10,85],[-60,-70,70],[60,-70,70],[-60,70,70],[60,70,70]];
+   c.save();c.lineJoin='round';c.strokeStyle=INK;c.lineWidth=14;cl.forEach(([dx,dy,r])=>{c.beginPath();c.arc(bx+dx*k,by+dy*k,r*k,0,7);c.stroke()});
+   [[1015,425,22],[1048,462,13]].forEach(([x,y,r])=>{c.beginPath();c.arc(x,y,r,0,7);c.stroke()});
+   c.fillStyle='#fffaf0';cl.forEach(([dx,dy,r])=>{c.beginPath();c.arc(bx+dx*k,by+dy*k,r*k,0,7);c.fill()});[[1015,425,22],[1048,462,13]].forEach(([x,y,r])=>{c.beginPath();c.arc(x,y,r,0,7);c.fill()});c.restore();
+   // mini oda: tuvalete kurulmuş ev
+   c.save();c.beginPath();cl.forEach(([dx,dy,r])=>{c.moveTo(bx+dx*k+r*k,by+dy*k);c.arc(bx+dx*k,by+dy*k,r*k,0,7)});c.clip();
+   c.fillStyle='#f3dcc0';c.fillRect(bx-180,by-130,360,260);c.fillStyle='#c79a6a';c.fillRect(bx-180,by+62,360,70);line(c,[[bx-180,by+62],[bx+180,by+62]],3);
+   box(c,bx-26,by-88,60,44,4,'#fff',3);line(c,[[bx-18,by-58],[bx-4,by-72],[bx+8,by-56],[bx+22,by-66]],3,'#3f9b5a');
+   line(c,[[bx-118,by+62],[bx-118,by-30]],4);c.beginPath();c.moveTo(bx-138,by-30);c.lineTo(bx-98,by-30);c.lineTo(bx-108,by-62);c.lineTo(bx-128,by-62);c.closePath();fs(c,'#ffe48a',3);
+   c.beginPath();c.ellipse(bx+10,by+78,92,14,0,0,7);fs(c,'#c9505a',3);
+   box(c,bx-100,by-6,62,60,10,'#b4563e',3);box(c,bx-112,by+14,26,40,8,'#b4563e',3);box(c,bx-88,by+20,50,32,6,'#c9684e',0);
+   box(c,bx+112,by+30,30,32,4,'#c0623a',3);line(c,[[bx+127,by+30],[bx+109,by-6]],4,'#3f9b5a');line(c,[[bx+127,by+30],[bx+146,by-8]],4,'#3f9b5a');line(c,[[bx+127,by+30],[bx+127,by-18]],4,'#3f9b5a');
+   person(c,bx+14,by+70,.3,{shirt:'#6aa3c8',pose:'phone',phone:true,mood:'happy',t:.3,look:1});c.restore();}
+
+  if(o.clock){stopw(c,150,330,64,'2:00',{arc:.5});stopw(c,1190,210,50,'2:00',{arc:.5})}
+  big(c,T[0],320,90,580,130,'#fff','center');big(c,T[1],960,90,560,130,A,'center');big(c,T[2],640,225,1100,40,'#fff','center',10);if(o.q)qmark(c,640,520,150,1,A)}
+ else{c.fillStyle='#f4ecd8';c.fillRect(0,0,1280,720);rays(930,360,'#fff');door(c,930,740,2.1,{ind:'red'});c.save();
+  if(o.glow){c.shadowColor=RED;c.shadowBlur=50}box(c,870,332,120,56,10,RED,6);c.restore();
+  big(c,'DOLU',930,361,100,30,'#fff','center',0);
+  person(c,560,705,1.0,{pose:'tense',mood:face,t:.3,look:1});if(o.clock)clock(c,1190,140,62,6);
+  big(c,T[0],50,110,640,170,'#fff');big(c,T[1],50,255,640,125,A);big(c,T[2],50,350,640,40,'#fff','left',10);if(o.q)qmark(c,1190,340,170,1,A)}
+}
+function render(){draw(cx,st);[[$('s1'),168],[$('s2'),120]].forEach(([k])=>{const g=k.getContext('2d');g.clearRect(0,0,k.width,k.height);g.drawImage(cv,0,0,k.width,k.height)});
+ CONS.forEach((k,i)=>$('cons').children[i].classList.toggle('on',k.id===st.con));$('t1').value=st.txt[st.con][0];$('t2').value=st.txt[st.con][1];$('t3').value=st.txt[st.con][2];
+ [...$('sws').children].forEach((b,i)=>b.classList.toggle('on',i===st.acc));['Clock','Q','Glow','Face'].forEach(k=>$('b'+k).classList.toggle('on',st[k.toLowerCase()]));
+ try{localStorage.setItem('thumbSt',JSON.stringify(st))}catch(e){}}
+CONS.forEach(k=>{const b=document.createElement('button');b.textContent=k.n;b.onclick=()=>{st.con=k.id;render()};$('cons').appendChild(b)});
+COLS.forEach((col,i)=>{const b=document.createElement('button');b.className='sw';b.style.background=col;b.onclick=()=>{st.acc=i;render()};$('sws').appendChild(b)});
+['t1','t2','t3'].forEach((id,i)=>$(id).oninput=e=>{st.txt[st.con][i]=e.target.value;render()});
+[['bClock','clock'],['bQ','q'],['bGlow','glow'],['bFace','face']].forEach(([id,k])=>$(id).onclick=()=>{st[k]=!st[k];render()});
+let db=null;(async()=>{try{db=await claude.use('db')}catch(e){}})();
+$('save').onclick=async()=>{const d={concept:st.con,conceptName:CONS.find(k=>k.id===st.con).n,texts:st.txt[st.con],accent:COLS[st.acc],clock:st.clock,qmark:st.q,glow:st.glow,worriedFace:st.face,savedAt:Date.now()};
+ if(!db){$('msg').textContent='Bu tarayıcıya kaydedildi (canlı bağlantı yok; ben okuyamam).';return}
+ try{await db.doc('secim/thumbnail').set(d);$('msg').textContent='Kaydedildi: '+d.conceptName+'. Sohbete "seçtim" yaz.'}catch(e){$('msg').textContent='Kayıt hatası: '+(e.message||e)}};
+render();
+</script>
+</body></html>
