@@ -1,4 +1,4 @@
-# Tuvalet Kapısının Önünde Zaman Neden Yavaşlar?
+# Tuvalet Sırası: Beynin Zamanı Uzatan 3 Hilesi
 
 Biçim: 16:9 · yaklaşık 3 dk · bölümlü · seslendirme (yapay ses) · DURUM: onay bekliyor
 

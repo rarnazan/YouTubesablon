@@ -1,4 +1,4 @@
-# Görsel plan — Tuvalet Kapısının Önünde Zaman Neden Yavaşlar?
+# Görsel plan — Tuvalet Sırası: Beynin Zamanı Uzatan 3 Hilesi
 
 Biçim: yatay 16:9 · 55 sahne · süreler **ses hizalamasından** (ElevenLabs, Ramazan sesi, hız 1,08; toplam 3:26).
 
