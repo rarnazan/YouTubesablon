@@ -2,386 +2,441 @@
  {
   "sahne": 1,
   "baslangic": "Kapının önündesin.",
-  "zaman_taslak_sn": 0.0,
   "is": "Mekânı ve beklemeyi kur. Henüz hiçbir ipucu yok.",
-  "prompt": "Koridorun sonunda duran kapının önünde arkadan görünen Bekleyen, kadraj geniş. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; kapının altından sarı ışık çizgisi koridora uzanıyor, kol göstergesi kırmızı. Koridorda başka kimse ve eşya yok. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Koridorun sonunda duran kapının önünde arkadan görünen Bekleyen, kadraj geniş. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; kapının altından sarı ışık çizgisi koridora uzanıyor, kol göstergesi kırmızı. Koridorda başka kimse ve eşya yok. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 0.0,
+  "bitis_sn": 3.84
  },
  {
   "sahne": 2,
   "baslangic": "Telefona bakıyorsun: on dört sıfır üç.",
-  "zaman_taslak_sn": 3.4,
   "is": "İlk saat okuması; dakika değişince fark edilecek.",
-  "prompt": "Yakın plan: Bekleyen'in elindeki telefonda büyük «14.03» yazıyor, telefonun arkasında bulanık yeşil kapı. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür yalnızca el ve kazak kolu görünür. Başka ayrıntı yok. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Yakın plan: Bekleyen'in elindeki telefonda büyük «14.03» yazıyor, telefonun arkasında bulanık yeşil kapı. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür yalnızca el ve kazak kolu görünür. Başka ayrıntı yok. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 3.84,
+  "bitis_sn": 7.93
  },
  {
   "sahne": 3,
   "baslangic": "Tekrar bakıyorsun: on dört sıfır dört.",
-  "zaman_taslak_sn": 7.2,
   "is": "Aynı kadraj, yalnız saat değişir; bir dakika geçti.",
-  "prompt": "Bir önceki kareyle aynı yakın plan: aynı el, aynı telefon, bulanık yeşil kapı; telefonda artık «14.04» yazıyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür aynı kazakla. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bir önceki kareyle aynı yakın plan: aynı el, aynı telefon, bulanık yeşil kapı; telefonda artık «14.04» yazıyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür aynı kazakla. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 7.93,
+  "bitis_sn": 10.89
  },
  {
   "sahne": 4,
   "baslangic": "Ama sana göre içerideki kişi oraya taşınmış.",
-  "zaman_taslak_sn": 10.3,
   "is": "Abartılı his: bekleyen kişinin zihinsel görüntüsü (temsili).",
-  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Kapının aralığından içeriye taşınmış küçük bir koltuk, bir saksı bitkisi ve bir halı rulosu görünüyor (temsili, mizahi abartı); önde Bekleyen kaşlarını kaldırmış, kolları kavuşturulmuş. Koridor boş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Kapının aralığından içeriye taşınmış küçük bir koltuk, bir saksı bitkisi ve bir halı rulosu görünüyor (temsili, mizahi abartı); önde Bekleyen kaşlarını kaldırmış, kolları kavuşturulmuş. Koridor boş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 10.89,
+  "bitis_sn": 13.39
  },
  {
   "sahne": 5,
   "baslangic": "Bu his, saatinin bozuk olmasından gelmiyor.",
-  "zaman_taslak_sn": 12.8,
   "is": "Saat bozuk değil; doğru çalışıyor.",
-  "prompt": "Bekleyen telefon saatine bakıyor; telefonda net «14.04» ve yanında küçük yeşil onay işareti. Arkada bulanık kapı. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen telefon saatine bakıyor; telefonda net «14.04» ve yanında küçük yeşil onay işareti. Arkada bulanık kapı. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 13.39,
+  "bitis_sn": 15.92
  },
  {
   "sahne": 6,
   "baslangic": "Beynin bu bekleyişi üç ayrı yoldan uzatıyor.",
-  "zaman_taslak_sn": 14.8,
   "is": "Üç ayrı neden olacağını duyur; adlarını henüz açma.",
-  "prompt": "Bekleyen'in yan profili; kafasının üstünde yan yana üç boş, kesikli çizgili daire, içinde yalnızca 1, 2, 3 rakamları. Daireler solgun, içleri boş. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen'in yan profili; kafasının üstünde yan yana üç boş, kesikli çizgili daire, içinde yalnızca 1, 2, 3 rakamları. Daireler solgun, içleri boş. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 15.92,
+  "bitis_sn": 22.74
  },
  {
   "sahne": 7,
   "baslangic": "İlk hile kapının kendisi.",
-  "zaman_taslak_sn": 21.0,
   "is": "Birinci neden: kapı. Rakam 1 yanar.",
-  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; kadrajı dolduran yakın plan. Sol üstte hardal sarısı parlayan «1» çıkartması, ikisi solgun «2» ve «3». Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; kadrajı dolduran yakın plan. Sol üstte hardal sarısı parlayan «1» çıkartması, ikisi solgun «2» ve «3». Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 22.74,
+  "bitis_sn": 26.39
  },
  {
   "sahne": 8,
   "baslangic": "Bankada numara aldığında",
-  "zaman_taslak_sn": 24.1,
   "is": "Bilgi veren bekleme örneği.",
-  "prompt": "Bir banka bekleme salonu: duvarda ekran «Sizden önce 3 kişi var» yazıyor; elinde sıra fişi tutan  yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Sıralı sandalyeler, sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bir banka bekleme salonu: duvarda ekran «Sizden önce 3 kişi var» yazıyor; elinde sıra fişi tutan  yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Sıralı sandalyeler, sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 26.39,
+  "bitis_sn": 29.52
  },
  {
   "sahne": 9,
   "baslangic": "Burada elinde sıfır bilgi var.",
-  "zaman_taslak_sn": 27.6,
   "is": "Aynı kişi, bilgisiz kapı.",
-  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; üstünde boş, yazısız küçük bir ekran, ekranda yalnızca bir çizgi «—». Önde Bekleyen yan duruyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; üstünde boş, yazısız küçük bir ekran, ekranda yalnızca bir çizgi «—». Önde Bekleyen yan duruyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 29.52,
+  "bitis_sn": 31.2
  },
  {
   "sahne": 10,
   "baslangic": "Bekleme psikolojisini inceleyen David Maister",
-  "zaman_taslak_sn": 29.3,
   "is": "Atıf: eski bir makale (portre yok).",
-  "prompt": "Eski, kenarı kıvrık bir makalenin ilk sayfası; başlık «Bekleme Kuyruklarının Psikolojisi», altında «1985». Altı çizili satırlar. Krem masada duruyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Eski, kenarı kıvrık bir makalenin ilk sayfası; başlık «Bekleme Kuyruklarının Psikolojisi», altında «1985». Altı çizili satırlar. Krem masada duruyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 31.2,
+  "bitis_sn": 35.67
  },
  {
   "sahne": 11,
   "baslangic": "Süresi bilinmeyen bekleme, süresi bilinenden uzun hissedilir.",
-  "zaman_taslak_sn": 32.1,
   "is": "İki bekleme çubuğu: bilinen kısa, bilinmeyen uzun.",
-  "prompt": "Yatay iki çubuk: üstte «3 dk» etiketli, doluluk çubuğu yarıya gelmiş kısa çubuk; altta etiketsiz, «?» işaretli, sağa taşan kesikli uzun çubuk. Sade lacivert-hardal renkler. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Yatay iki çubuk: üstte «3 dk» etiketli, doluluk çubuğu yarıya gelmiş kısa çubuk; altta etiketsiz, «?» işaretli, sağa taşan kesikli uzun çubuk. Sade lacivert-hardal renkler. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 35.67,
+  "bitis_sn": 39.08
  },
  {
   "sahne": 12,
   "baslangic": "Nedeni açıklanmayan bekleme de açıklanandan uzun gelir.",
-  "zaman_taslak_sn": 34.5,
   "is": "Açıklamalı ve açıklamasız kapı.",
-  "prompt": "İki kapı yan yana: soldaki kapıda küçük bir kağıtta «kısa bir işlem sürüyor» yazıyor; sağdaki kapı boş. İki kapı aynı boyda ve aynı renkte. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "İki kapı yan yana: soldaki kapıda küçük bir kağıtta «kısa bir işlem sürüyor» yazıyor; sağdaki kapı boş. İki kapı aynı boyda ve aynı renkte. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 39.08,
+  "bitis_sn": 42.02
  },
  {
   "sahne": 13,
   "baslangic": "Kapının arkası ikisini birden yapıyor",
-  "zaman_taslak_sn": 36.9,
   "is": "Kapı hem süre hem açıklama vermiyor.",
-  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; kapı üzerinde iki üstü çizili küçük etiket: «süre», «açıklama». Önde Bekleyen omuz silkiyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi; kapı üzerinde iki üstü çizili küçük etiket: «süre», «açıklama». Önde Bekleyen omuz silkiyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 42.02,
+  "bitis_sn": 45.86
  },
  {
   "sahne": 14,
   "baslangic": "İki durumu yan yana koy.",
-  "zaman_taslak_sn": 40.3,
   "is": "Eş koşullu karşılaştırma kurulur: iki kapı, iki Bekleyen.",
-  "prompt": "Yan yana iki aynı kapı ve önlerinde birer Bekleyen (aynı kıyafet). Soldaki kapının üstünde kağıt: «en geç 3 dk»; sağdaki kapıda hiçbir şey yazmıyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Yan yana iki aynı kapı ve önlerinde birer Bekleyen (aynı kıyafet). Soldaki kapının üstünde kağıt: «en geç 3 dk»; sağdaki kapıda hiçbir şey yazmıyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 45.86,
+  "bitis_sn": 51.93
  },
  {
   "sahne": 15,
   "baslangic": "Gerçek süre ikisinde de üç dakika olsun.",
-  "zaman_taslak_sn": 45.9,
   "is": "İki kronometre aynı süreyi gösterir.",
-  "prompt": "İki özdeş kronometre yan yana, ikisi de «3:00» gösteriyor; arkada solgun iki kapı. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "İki özdeş kronometre yan yana, ikisi de «3:00» gösteriyor; arkada solgun iki kapı. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 51.93,
+  "bitis_sn": 54.1
  },
  {
   "sahne": 16,
   "baslangic": "Birincisinde \"bir şey değil\" dersin",
-  "zaman_taslak_sn": 48.3,
   "is": "Sol kişi sakin.",
-  "prompt": "Soldaki kapının («en geç 3 dk» kağıdı) önünde duvara yaslanmış rahat Bekleyen; yanında konuşma balonu: «bir şey değil». Sağ taraf kadrajda solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Soldaki kapının («en geç 3 dk» kağıdı) önünde duvara yaslanmış rahat Bekleyen; yanında konuşma balonu: «bir şey değil». Sağ taraf kadrajda solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 54.1,
+  "bitis_sn": 56.82
  },
  {
   "sahne": 17,
   "baslangic": "İkincisinde her saniye aynı soruyu açar",
-  "zaman_taslak_sn": 50.7,
   "is": "Sağ kişi gergin, iki soru.",
-  "prompt": "Yazısız kapının önünde gergin Bekleyen, iki yanında iki konuşma balonu: «şimdi mi çıkar?», «hiç çıkmaz mı?». Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı boş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Yazısız kapının önünde gergin Bekleyen, iki yanında iki konuşma balonu: «şimdi mi çıkar?», «hiç çıkmaz mı?». Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı boş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 56.82,
+  "bitis_sn": 61.17
  },
  {
   "sahne": 18,
   "baslangic": "Beklemeyi uzatan şey süre değil, o soru.",
-  "zaman_taslak_sn": 54.8,
   "is": "Suçlu süre değil soru.",
-  "prompt": "Ortada büyük, hardal sarısı parlayan bir «?» ve altında solgun, sönük bir kronometre; sağda Bekleyen kafasının üstünde aynı «?». Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Ortada büyük, hardal sarısı parlayan bir «?» ve altında solgun, sönük bir kronometre; sağda Bekleyen kafasının üstünde aynı «?». Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 61.17,
+  "bitis_sn": 63.65
  },
  {
   "sahne": 19,
   "baslangic": "Bir de sıra meselesi var.",
-  "zaman_taslak_sn": 57.2,
   "is": "Yeni bakış: sıra.",
-  "prompt": "Koridorun başında iki farklı kıyafetli figür ve Bekleyen, kapının önünde dağınık duruyor; hiçbir işaret yok. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Kadraj geniş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Koridorun başında iki farklı kıyafetli figür ve Bekleyen, kapının önünde dağınık duruyor; hiçbir işaret yok. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Kadraj geniş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 63.65,
+  "bitis_sn": 65.07
  },
  {
   "sahne": 20,
   "baslangic": "Kuyrukta kimin önce geldiği görünür.",
-  "zaman_taslak_sn": 59.0,
   "is": "Karşılaştırma: kuyrukta sıra görünür.",
-  "prompt": "Zemin çizgisiyle düzenli bir sıra: üç figür arka arkaya, kafalarının üstünde 1, 2, 3 rakamları. Düz, sade; sıranın önünde bir gişe. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Zemin çizgisiyle düzenli bir sıra: üç figür arka arkaya, kafalarının üstünde 1, 2, 3 rakamları. Düz, sade; sıranın önünde bir gişe. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 65.07,
+  "bitis_sn": 67.13
  },
  {
   "sahne": 21,
   "baslangic": "Tuvalet kapısında çoğu zaman görünmez.",
-  "zaman_taslak_sn": 60.7,
   "is": "Karşılaştırma: kapıda sıra belirsiz.",
-  "prompt": "Koridor: sıralı çizgi yok; üç figür kapının önünde birbirine yakın, başlarının üstünde üç ayrı «?» var; kapının üstünde küçük genel «WC» tabelası. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Koridor: sıralı çizgi yok; üç figür kapının önünde birbirine yakın, başlarının üstünde üç ayrı «?» var; kapının üstünde küçük genel «WC» tabelası. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 67.13,
+  "bitis_sn": 73.73
  },
  {
   "sahne": 22,
   "baslangic": "Maister'in listesinde bunun da adı var",
-  "zaman_taslak_sn": 65.5,
   "is": "Madde kartı: haksız bekleme.",
-  "prompt": "Kenarı kıvrık krem bir kartta beş maddelik liste; bir satır hardal sarısı işaretli: «haksız bekleme, haklı beklemeden uzun hissedilir». Diğer satırlar bulanık. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Kenarı kıvrık krem bir kartta beş maddelik liste; bir satır hardal sarısı işaretli: «haksız bekleme, haklı beklemeden uzun hissedilir». Diğer satırlar bulanık. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 73.73,
+  "bitis_sn": 79.14
  },
  {
   "sahne": 23,
   "baslangic": "İkinci hile senin yaptığın şey: saate bakmak.",
-  "zaman_taslak_sn": 69.7,
   "is": "İkinci neden: saat. Rakam 2 yanar.",
-  "prompt": "Bekleyen'in bileğindeki saate bakan yakın plan; sol üstte parlayan «2» çıkartması, «1» ve «3» solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen'in bileğindeki saate bakan yakın plan; sol üstte parlayan «2» çıkartması, «1» ve «3» solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 79.14,
+  "bitis_sn": 82.02
  },
  {
   "sahne": 24,
   "baslangic": "Psikologlar Richard Block ve Dan Zakay'ın",
-  "zaman_taslak_sn": 72.1,
   "is": "Model: dikkat kapısı.",
-  "prompt": "Basit şema: solda tik tak eden küçük saat, ortada bir turnike kapısı, sağda bir kafa siluetinin içinde sayaç. Kapı araları dar, tikler az geçiyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Basit şema: solda tik tak eden küçük saat, ortada bir turnike kapısı, sağda bir kafa siluetinin içinde sayaç. Kapı araları dar, tikler az geçiyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 82.02,
+  "bitis_sn": 86.44
  },
  {
   "sahne": 25,
   "baslangic": "Zamana ne kadar dikkat verirsen",
-  "zaman_taslak_sn": 75.9,
   "is": "Kapı genişler, daha çok tik geçer.",
-  "prompt": "Aynı şema; turnike kapısı bu kez geniş açık, onlarca küçük tik kafa siluetine akıyor, kafa içindeki sayaç yükseliyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Aynı şema; turnike kapısı bu kez geniş açık, onlarca küçük tik kafa siluetine akıyor, kafa içindeki sayaç yükseliyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 86.44,
+  "bitis_sn": 90.05
  },
  {
   "sahne": 26,
   "baslangic": "Bir işle uğraşırken zamanı unutursun.",
-  "zaman_taslak_sn": 79.7,
   "is": "Meşgul kişi.",
-  "prompt": "Bekleyen telefona mesaj yazarken gülümsüyor; arkada küçücük, solgun bir saat. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı ufak, uzakta. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen telefona mesaj yazarken gülümsüyor; arkada küçücük, solgun bir saat. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı ufak, uzakta. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 90.05,
+  "bitis_sn": 92.59
  },
  {
   "sahne": 27,
   "baslangic": "Hiçbir işle uğraşmazken tek iş kalır: dakikayı saymak.",
-  "zaman_taslak_sn": 81.4,
   "is": "Boş eller, dev saat.",
-  "prompt": "Eli boş Bekleyen, arkasında kadrajı dolduran dev bir duvar saati; saniye ibresi vurgulu, saat çevresinde sıralı tik noktaları. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Eli boş Bekleyen, arkasında kadrajı dolduran dev bir duvar saati; saniye ibresi vurgulu, saat çevresinde sıralı tik noktaları. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 92.59,
+  "bitis_sn": 96.05
  },
  {
   "sahne": 28,
   "baslangic": "İngilizcede buna",
-  "zaman_taslak_sn": 84.1,
   "is": "Deyim: izlenen tencere.",
-  "prompt": "Ocakta kapağı kapalı bir tencere; tencerenin önünde gözlü, dikkat kesilmiş küçük bir saat figürü (stilize), kenarda küçük «izlenen tencere kaynamaz» yazısı. Sade mutfak arka planı. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Ocakta kapağı kapalı bir tencere; tencerenin önünde gözlü, dikkat kesilmiş küçük bir saat figürü (stilize), kenarda küçük «izlenen tencere kaynamaz» yazısı. Sade mutfak arka planı. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 96.05,
+  "bitis_sn": 99.07
  },
  {
   "sahne": 29,
   "baslangic": "Bu yüzden telefonda başka bir şeye bakmak işe yarıyor.",
-  "zaman_taslak_sn": 86.2,
   "is": "Çözüm 1: dikkat başka yere.",
-  "prompt": "Bekleyen telefonda bir haber sayfasına bakıyor; arkada küçük yeşil kapı. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Telefonda genel bir başlık çizgileri. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen telefonda bir haber sayfasına bakıyor; arkada küçük yeşil kapı. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Telefonda genel bir başlık çizgileri. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 99.07,
+  "bitis_sn": 101.87
  },
  {
   "sahne": 30,
   "baslangic": "Süre değişmiyor.",
-  "zaman_taslak_sn": 89.3,
   "is": "Süre aynı kalır, saymak biter.",
-  "prompt": "Yan yana iki kare: solda kronometre «0:40», sağda yine «0:40» ama yanında üstü çizili «say» kelimesi. Ortada eşittir işareti. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Yan yana iki kare: solda kronometre «0:40», sağda yine «0:40» ama yanında üstü çizili «say» kelimesi. Ortada eşittir işareti. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 101.87,
+  "bitis_sn": 104.28
  },
  {
   "sahne": 31,
   "baslangic": "Bekleme araştırmalarında tekrar eden bir bulgu bu",
-  "zaman_taslak_sn": 91.0,
   "is": "Meşgul zaman kısa akar.",
-  "prompt": "İki yatay çubuk: üstte kısa «meşgul» çubuğu, altta uzun «boş» çubuğu; lacivert-hardal, etiketli. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "İki yatay çubuk: üstte kısa «meşgul» çubuğu, altta uzun «boş» çubuğu; lacivert-hardal, etiketli. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 104.28,
+  "bitis_sn": 109.69
  },
  {
   "sahne": 32,
   "baslangic": "Bir mesaja cevap yaz",
-  "zaman_taslak_sn": 95.5,
   "is": "Üç küçük eylem.",
-  "prompt": "Yan yana üç kare: bir sohbet balonu, bir haber başlığı, madde işaretli bir alışveriş listesi. Her biri sade; aralarında ince çizgiler. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Yan yana üç kare: bir sohbet balonu, bir haber başlığı, madde işaretli bir alışveriş listesi. Her biri sade; aralarında ince çizgiler. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 109.69,
+  "bitis_sn": 117.36
  },
  {
   "sahne": 33,
   "baslangic": "Üçüncü hile en sinsisi: acelen.",
-  "zaman_taslak_sn": 102.4,
   "is": "Üçüncü neden: acele. Rakam 3 yanar.",
-  "prompt": "Gergin Bekleyen kapının önünde ayak ayak üstüne atmış, kolları göğsünde; sol üstte parlayan «3» çıkartması, «1» ve «2» solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Gergin Bekleyen kapının önünde ayak ayak üstüne atmış, kolları göğsünde; sol üstte parlayan «3» çıkartması, «1» ve «2» solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 117.36,
+  "bitis_sn": 119.75
  },
  {
   "sahne": 34,
   "baslangic": "Sıkışıkken vücudun bir tür alarm durumuna geçer.",
-  "zaman_taslak_sn": 104.1,
   "is": "Alarm durumu.",
-  "prompt": "Bekleyen'in göğüs hizasında küçük kırmızı bir alarm lambası yanıp sönüyor, çevresinde kısa çizgiler. Arka plan krem, sade. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen'in göğüs hizasında küçük kırmızı bir alarm lambası yanıp sönüyor, çevresinde kısa çizgiler. Arka plan krem, sade. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 119.75,
+  "bitis_sn": 122.37
  },
  {
   "sahne": 35,
   "baslangic": "Korku, heyecan, rahatsızlık gibi",
-  "zaman_taslak_sn": 106.6,
   "is": "İç saat hızlanır.",
-  "prompt": "Bekleyen'in kafasının içi kesit: dişlili küçük bir saat, ibreler hızlı, çevresinde hareket yayları; yanında üç küçük yüz ikonu (korku, heyecan, rahatsızlık). Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen'in kafasının içi kesit: dişlili küçük bir saat, ibreler hızlı, çevresinde hareket yayları; yanında üç küçük yüz ikonu (korku, heyecan, rahatsızlık). Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 122.37,
+  "bitis_sn": 126.48
  },
  {
   "sahne": 36,
   "baslangic": "Psikolog Sylvie Droit-Volet'nin deneylerinde",
-  "zaman_taslak_sn": 109.3,
   "is": "Temsili laboratuvar.",
-  "prompt": "Temsili canlandırma: laboratuvarda masada bir katılımcı figür, önünde ekranda çizgi film korkmuş yüz; yanında zaman ölçen kronometre. Gerçek kişi yok; sahne temsili. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Temsili canlandırma: laboratuvarda masada bir katılımcı figür, önünde ekranda çizgi film korkmuş yüz; yanında zaman ölçen kronometre. Gerçek kişi yok; sahne temsili. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 126.48,
+  "bitis_sn": 133.65
  },
  {
   "sahne": 37,
   "baslangic": "İç saat hızlanınca",
-  "zaman_taslak_sn": 114.1,
   "is": "Dışarı 1 sn, içeride çok tik.",
-  "prompt": "İki saat yan yana: solda «dışarıdaki 1 sn» için tek tik, sağda «içerideki saat» için üç tik. Hızlı saatte ibre bulanık. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "İki saat yan yana: solda «dışarıdaki 1 sn» için tek tik, sağda «içerideki saat» için üç tik. Hızlı saatte ibre bulanık. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 133.65,
+  "bitis_sn": 138.4
  },
  {
   "sahne": 38,
   "baslangic": "Bu deneyler tuvalet kapısında yapılmadı.",
-  "zaman_taslak_sn": 117.9,
   "is": "Net sınır: deney laboratuvarda, kapıda değil.",
-  "prompt": "Sol yarıda laboratuvar odası, sağ yarıda koridorda kapı; ikisinin arasında kesikli, ucu açık bir çizgi ve ortada küçük «?». Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Sol yarıda laboratuvar odası, sağ yarıda koridorda kapı; ikisinin arasında kesikli, ucu açık bir çizgi ve ortada küçük «?». Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 138.4,
+  "bitis_sn": 143.14
  },
  {
   "sahne": 39,
   "baslangic": "Ama mekanizma aynı.",
-  "zaman_taslak_sn": 121.7,
   "is": "Kesikli çizgi tamamlanır.",
-  "prompt": "Aynı iki oda; aradaki kesikli çizgi artık düz, kalın bir çizgi, ortada küçük hardal sarısı bir ok. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Aynı iki oda; aradaki kesikli çizgi artık düz, kalın bir çizgi, ortada küçük hardal sarısı bir ok. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 143.14,
+  "bitis_sn": 144.3
  },
  {
   "sahne": 40,
   "baslangic": "Aynı kapının önünde aynı doksan saniyeyi bekleyen iki kişiyi düşün.",
-  "zaman_taslak_sn": 122.8,
   "is": "İki kişi, aynı kapı, aynı süre.",
-  "prompt": "Aynı kapı önünde yan yana iki Bekleyen figür (biri gergin, biri sakin); üstte ortak «1:30» kronometre. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür; ikinci figür aynı kıyafetin açık mavi kazaklı hâli. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Aynı kapı önünde yan yana iki Bekleyen figür (biri gergin, biri sakin); üstte ortak «1:30» kronometre. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür; ikinci figür aynı kıyafetin açık mavi kazaklı hâli. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 144.3,
+  "bitis_sn": 148.1
  },
  {
   "sahne": 41,
   "baslangic": "Biri sıkışık, biri değil.",
-  "zaman_taslak_sn": 126.2,
   "is": "İki iç saat farklı hızda.",
-  "prompt": "İki kafa kesiti yan yana: soldaki kafada hızlı, bulanık ibreli saat; sağdakinde sakin, net ibreli saat. Altında «1:30» ortak etiket. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "İki kafa kesiti yan yana: soldaki kafada hızlı, bulanık ibreli saat; sağdakinde sakin, net ibreli saat. Altında «1:30» ortak etiket. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 148.1,
+  "bitis_sn": 152.23
  },
  {
   "sahne": 42,
   "baslangic": "Bütün bunları tek cümleye sığdırayım.",
-  "zaman_taslak_sn": 129.7,
   "is": "Özet kartı: benim özetim.",
-  "prompt": "Krem bir kart; üstünde küçük etiket «benim özetim, formül değil». Kart içi boş, altta sade blok çizimleri için yer. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Krem bir kart; üstünde küçük etiket «benim özetim, formül değil». Kart içi boş, altta sade blok çizimleri için yer. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 152.23,
+  "bitis_sn": 156.14
  },
  {
   "sahne": 43,
   "baslangic": "Hissettiğin bekleme, gerçek süreye",
-  "zaman_taslak_sn": 133.4,
   "is": "Blok yığını: gerçek süre + 3 ek.",
-  "prompt": "Üst üste dizilmiş dört blok: tabanda geniş lacivert «gerçek süre», üstünde hardal sarısı üç küçük blok «belirsizlik», «dikkat», «acele». Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Üst üste dizilmiş dört blok: tabanda geniş lacivert «gerçek süre», üstünde hardal sarısı üç küçük blok «belirsizlik», «dikkat», «acele». Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 156.14,
+  "bitis_sn": 162.42
  },
  {
   "sahne": 44,
   "baslangic": "Bu üçünden biri azalırsa his de küçülüyor.",
-  "zaman_taslak_sn": 137.9,
   "is": "Bir blok kalkınca yığın kısalır.",
-  "prompt": "Aynı yığın; «acele» bloğu yana atılmış, yığın kısalmış, yanında ince ok aşağı. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Aynı yığın; «acele» bloğu yana atılmış, yığın kısalmış, yanında ince ok aşağı. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 162.42,
+  "bitis_sn": 165.11
  },
  {
   "sahne": 45,
   "baslangic": "Şimdi tarafı değiştir.",
-  "zaman_taslak_sn": 140.3,
   "is": "Kamera kapının öbür tarafına geçer.",
-  "prompt": "Kapı duvarının yatay kesiti: sol tarafta koridor ve Bekleyen, sağ tarafta buzlu cam gibi bulanık iç mekân. Orta çizgi duvar. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Kapı duvarının yatay kesiti: sol tarafta koridor ve Bekleyen, sağ tarafta buzlu cam gibi bulanık iç mekân. Orta çizgi duvar. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 165.11,
+  "bitis_sn": 166.41
  },
  {
   "sahne": 46,
   "baslangic": "İçerideki kişi kendi işiyle meşgul.",
-  "zaman_taslak_sn": 141.4,
   "is": "İçerideki kişi siluet; saatsiz.",
-  "prompt": "Buzlu iç mekânda küçük siluet bir kişi telefona bakıyor. Duvarda saat yok. Tasteful, ayrıntısız siluet; krem ve soluk yeşil. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Buzlu iç mekânda küçük siluet bir kişi telefona bakıyor. Duvarda saat yok. Tasteful, ayrıntısız siluet; krem ve soluk yeşil. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 166.41,
+  "bitis_sn": 172.14
  },
  {
   "sahne": 47,
   "baslangic": "Üç hile de onun tarafında ters çalışıyor.",
-  "zaman_taslak_sn": 145.9,
   "is": "Üç çıkartma ters dönmüş.",
-  "prompt": "Üç yuvarlak çıkartma yan yana «1», «2», «3» baş aşağı çevrilmiş ve soluk; altlarında küçük yeşil «onay» işaretleri. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Üç yuvarlak çıkartma yan yana «1», «2», «3» baş aşağı çevrilmiş ve soluk; altlarında küçük yeşil «onay» işaretleri. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 172.14,
+  "bitis_sn": 174.43
  },
  {
   "sahne": 48,
   "baslangic": "Bu yüzden biri",
-  "zaman_taslak_sn": 148.3,
   "is": "İki farklı hüküm.",
-  "prompt": "Ortadaki duvarın iki yanında: iç tarafta siluet kişi, balon «iki dakika oldu»; dış tarafta Bekleyen, balon «yarım saat». Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Ortadaki duvarın iki yanında: iç tarafta siluet kişi, balon «iki dakika oldu»; dış tarafta Bekleyen, balon «yarım saat». Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 174.43,
+  "bitis_sn": 178.27
  },
  {
   "sahne": 49,
   "baslangic": "İkisi de yalan söylemiyor.",
-  "zaman_taslak_sn": 152.1,
   "is": "İki iç saat, iki doğru okuma.",
-  "prompt": "İki kafa kesiti: biri sakin saat, biri hızlı saat; ikisinin altında küçük yeşil onay. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "İki kafa kesiti: biri sakin saat, biri hızlı saat; ikisinin altında küçük yeşil onay. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 178.27,
+  "bitis_sn": 181.28
  },
  {
   "sahne": 50,
   "baslangic": "Üç hileye üç karşılık var.",
-  "zaman_taslak_sn": 155.2,
   "is": "Kapanış: üç çözüm kartı.",
-  "prompt": "Üç boş çıkartma yan yana, üçü de yeşil çerçeveli; içlerinde «1», «2», «3» yalnızca rakam, ilk çıkartma parlak. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Üç boş çıkartma yan yana, üçü de yeşil çerçeveli; içlerinde «1», «2», «3» yalnızca rakam, ilk çıkartma parlak. Sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 181.28,
+  "bitis_sn": 185.05
  },
  {
   "sahne": 51,
   "baslangic": "Beş dakikaya kadar beklerim",
-  "zaman_taslak_sn": 159.0,
   "is": "Kendi koyduğun tavan.",
-  "prompt": "Bekleyen telefona «5:00» zamanlayıcı kuruyor; kafasının üstünde kesikli çizgili düşünce balonunda kapı üzerinde küçük «5 dk» tabelası. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen telefona «5:00» zamanlayıcı kuruyor; kafasının üstünde kesikli çizgili düşünce balonunda kapı üzerinde küçük «5 dk» tabelası. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 185.05,
+  "bitis_sn": 188.91
  },
  {
   "sahne": 52,
   "baslangic": "İkincisi: saatten gözünü ayır",
-  "zaman_taslak_sn": 162.1,
   "is": "Çözüm 2.",
-  "prompt": "Bekleyen koridor duvarındaki bir afişe bakıyor; arkada yeşil kapı solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen koridor duvarındaki bir afişe bakıyor; arkada yeşil kapı solgun. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 188.91,
+  "bitis_sn": 191.63
  },
  {
   "sahne": 53,
   "baslangic": "Üçüncüsü: acelen gerçekten büyükse",
-  "zaman_taslak_sn": 164.5,
   "is": "Çözüm 3: başka kapı.",
-  "prompt": "Koridorun sonunda ikinci bir yeşil kapı, üzerinde ok ve küçük «WC» tabelası; Bekleyen yürüyerek ona yöneliyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Koridorun sonunda ikinci bir yeşil kapı, üzerinde ok ve küçük «WC» tabelası; Bekleyen yürüyerek ona yöneliyor. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 191.63,
+  "bitis_sn": 198.39
  },
  {
   "sahne": 54,
   "baslangic": "Bir dahaki sefere kapının önünde",
-  "zaman_taslak_sn": 169.7,
   "is": "Final: hatırlatma.",
-  "prompt": "Kapının önünde Bekleyen telefonu tam kaldırmış, durmuş. Kapı arkada sakin. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Kapının önünde Bekleyen telefonu tam kaldırmış, durmuş. Kapı arkada sakin. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Kapı: açık yeşil boyalı tek kanatlı kapı, krem kapı kolu, kolun üstünde küçük kırmızı «dolu» göstergesi, alt kenarda ince sarı ışık çizgisi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 198.39,
+  "bitis_sn": 202.7
  },
  {
   "sahne": 55,
   "baslangic": "tik tak eden şey kapının arkasında değil.",
-  "zaman_taslak_sn": 173.1,
   "is": "Son görüntü: saat kapıda değil, içeride.",
-  "prompt": "Bekleyen'in göğsünde kesit: küçük, sakin tik tak eden bir saat, hardal sarısı ışıkla. Arkada kapının üstünde saat yok. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş."
+  "prompt": "Bekleyen'in göğsünde kesit: küçük, sakin tik tak eden bir saat, hardal sarısı ışıkla. Arkada kapının üstünde saat yok. Bekleyen: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, küçük krem sırt çantalı, nokta gözlü sade bir yetişkin figür. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, açık yeşil kapı, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "baslangic_sn": 202.7,
+  "bitis_sn": 206.66
  }
 ]

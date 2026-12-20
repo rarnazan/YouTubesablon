@@ -19,3 +19,7 @@
 ## Açık sorular
 - Kanal nişi ve adı belirlenmedi (YouTube kanalı planı aşamasında).
 - Görsel varlıklar şimdilik kodla çizilen basit vektörler; görsel üretim aracı bağlanırsa `Gorsellik.md` promptlarıyla üretilecek.
+
+## Ses (kullanıcı kararı, 2026-12-20)
+- Seslendirme sesi: ElevenLabs hesabındaki **«Ramazan»** (klonlanmış, Türkçe) — `CPS2Dw63aVtqRvprgFMi` (hesapta aynı adlı ikinci bir ses `3WeaU5BpDomRQyPiSMP1` var; kullanıcı ilkini seçti). Burcu artık varsayılan değil.
+- Uzun video hızı: 1,08 (≈2,5 kelime/sn). 511 kelime = 3:26.

@@ -14,3 +14,4 @@
 - Canvas'ta `renderAt(t)` deterministik olmalı (tohumlu rastgele). Böylece render, sarma ve önizleme aynı kareyi verir.
 - Altyazı tek satır sığmazsa cümleyi ≤4–5 kelimelik parçalara böl.
 - Render çok hızlı bittiği için canlı panelde ara güncelleme düşmeyebilir; yine de başlangıç + bitiş yazılır (bkz. render_paneli.md).
+- `tts_elevenlabs.py "$(cat seslendirme.txt)" ses 1.08 <voice_id>` uzun metinde de tek çağrıda çalıştı (3600 karakter, ~206 sn, hata yok). Hesaptaki seslere `GET /v1/voices` ile, paylaşılan kütüphaneye `/v1/shared-voices?search=` ile bakılır.

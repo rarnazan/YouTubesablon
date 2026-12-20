@@ -14,3 +14,4 @@
 ## Yapılacaklar
 - [ ] tuz v2'yi 16:9 yerleşimle yeniden çiz (sahne koordinatları dikeyden yataya)
 - 2026-12-20 · tuvalet-bekleme-16x9 · metin onaylandı (~3 dk, 511 kelime), görsel plan çıkarıldı (55 sahne, taslak süreler). Sıradaki: ses (TTS) → Canvas → render (canlı panel). Karakter/stil seçimi bekleniyor (varsayılan düz vektör).
+- 2026-12-20 · tuvalet-bekleme-16x9 · ses üretildi (Ramazan CPS2…, hız 1,08, 206,1 sn); 55 sahnenin başlangıç zamanı kelime hizalamasından plan.json'a işlendi. Sıradaki: Canvas animasyonu + render.

@@ -1,6 +1,6 @@
 # Görsel plan — Tuvalet Kapısının Önünde Zaman Neden Yavaşlar?
 
-Biçim: yatay 16:9 · 55 sahne · süreler **taslak** (≈2,9 kelime/sn; ses gelince TTS hizalamasından güncellenecek).
+Biçim: yatay 16:9 · 55 sahne · süreler **ses hizalamasından** (ElevenLabs, Ramazan sesi, hız 1,08; toplam 3:26).
 
 **Kurgu notları:** Görsel stil geçici (düz vektör, kâğıt dokulu); kullanıcı karakter/stil seçince güncellenecek. Her sahne ilk söz geldiğinde açılır. Sahne 4, 36 **temsilidir** (mizahi abartı veya laboratuvar canlandırması; gerçek deney görüntüsü değil). Gizleme: bölüm adları (belirsizlik, dikkat, acele) söz gelmeden ekrana yazılmaz; 1-2-3 rakamları yalnızca ilgili ifadede yanar.
 
@@ -15,57 +15,57 @@ Biçim: yatay 16:9 · 55 sahne · süreler **taslak** (≈2,9 kelime/sn; ses gel
 | 2 | «Telefona bakıyorsun: on dört sıfır üç.» | 0:03 | İlk saat okuması; dakika değişince fark edilecek. |
 | 3 | «Tekrar bakıyorsun: on dört sıfır dört.» | 0:07 | Aynı kadraj, yalnız saat değişir; bir dakika geçti. |
 | 4 | «Ama sana göre içerideki kişi oraya taşınmış.» | 0:10 | Abartılı his: bekleyen kişinin zihinsel görüntüsü (temsili). |
-| 5 | «Bu his, saatinin bozuk olmasından gelmiyor.» | 0:12 | Saat bozuk değil; doğru çalışıyor. |
-| 6 | «Beynin bu bekleyişi üç ayrı yoldan uzatıyor.» | 0:14 | Üç ayrı neden olacağını duyur; adlarını henüz açma. |
-| 7 | «İlk hile kapının kendisi.» | 0:21 | Birinci neden: kapı. Rakam 1 yanar. |
-| 8 | «Bankada numara aldığında» | 0:24 | Bilgi veren bekleme örneği. |
-| 9 | «Burada elinde sıfır bilgi var.» | 0:27 | Aynı kişi, bilgisiz kapı. |
-| 10 | «Bekleme psikolojisini inceleyen David Maister» | 0:29 | Atıf: eski bir makale (portre yok). |
-| 11 | «Süresi bilinmeyen bekleme, süresi bilinenden uzun hissedilir.» | 0:32 | İki bekleme çubuğu: bilinen kısa, bilinmeyen uzun. |
-| 12 | «Nedeni açıklanmayan bekleme de açıklanandan uzun gelir.» | 0:34 | Açıklamalı ve açıklamasız kapı. |
-| 13 | «Kapının arkası ikisini birden yapıyor» | 0:36 | Kapı hem süre hem açıklama vermiyor. |
-| 14 | «İki durumu yan yana koy.» | 0:40 | Eş koşullu karşılaştırma kurulur: iki kapı, iki Bekleyen. |
-| 15 | «Gerçek süre ikisinde de üç dakika olsun.» | 0:45 | İki kronometre aynı süreyi gösterir. |
-| 16 | «Birincisinde "bir şey değil" dersin» | 0:48 | Sol kişi sakin. |
-| 17 | «İkincisinde her saniye aynı soruyu açar» | 0:50 | Sağ kişi gergin, iki soru. |
-| 18 | «Beklemeyi uzatan şey süre değil, o soru.» | 0:54 | Suçlu süre değil soru. |
-| 19 | «Bir de sıra meselesi var.» | 0:57 | Yeni bakış: sıra. |
-| 20 | «Kuyrukta kimin önce geldiği görünür.» | 0:58 | Karşılaştırma: kuyrukta sıra görünür. |
-| 21 | «Tuvalet kapısında çoğu zaman görünmez.» | 1:00 | Karşılaştırma: kapıda sıra belirsiz. |
-| 22 | «Maister'in listesinde bunun da adı var» | 1:05 | Madde kartı: haksız bekleme. |
-| 23 | «İkinci hile senin yaptığın şey: saate bakmak.» | 1:09 | İkinci neden: saat. Rakam 2 yanar. |
-| 24 | «Psikologlar Richard Block ve Dan Zakay'ın» | 1:12 | Model: dikkat kapısı. |
-| 25 | «Zamana ne kadar dikkat verirsen» | 1:15 | Kapı genişler, daha çok tik geçer. |
-| 26 | «Bir işle uğraşırken zamanı unutursun.» | 1:19 | Meşgul kişi. |
-| 27 | «Hiçbir işle uğraşmazken tek iş kalır: dakikayı saymak.» | 1:21 | Boş eller, dev saat. |
-| 28 | «İngilizcede buna» | 1:24 | Deyim: izlenen tencere. |
-| 29 | «Bu yüzden telefonda başka bir şeye bakmak işe yarıyor.» | 1:26 | Çözüm 1: dikkat başka yere. |
-| 30 | «Süre değişmiyor.» | 1:29 | Süre aynı kalır, saymak biter. |
-| 31 | «Bekleme araştırmalarında tekrar eden bir bulgu bu» | 1:31 | Meşgul zaman kısa akar. |
-| 32 | «Bir mesaja cevap yaz» | 1:35 | Üç küçük eylem. |
-| 33 | «Üçüncü hile en sinsisi: acelen.» | 1:42 | Üçüncü neden: acele. Rakam 3 yanar. |
-| 34 | «Sıkışıkken vücudun bir tür alarm durumuna geçer.» | 1:44 | Alarm durumu. |
-| 35 | «Korku, heyecan, rahatsızlık gibi» | 1:46 | İç saat hızlanır. |
-| 36 | «Psikolog Sylvie Droit-Volet'nin deneylerinde» | 1:49 | Temsili laboratuvar. |
-| 37 | «İç saat hızlanınca» | 1:54 | Dışarı 1 sn, içeride çok tik. |
-| 38 | «Bu deneyler tuvalet kapısında yapılmadı.» | 1:57 | Net sınır: deney laboratuvarda, kapıda değil. |
-| 39 | «Ama mekanizma aynı.» | 2:01 | Kesikli çizgi tamamlanır. |
-| 40 | «Aynı kapının önünde aynı doksan saniyeyi bekleyen iki kişiyi düşün.» | 2:02 | İki kişi, aynı kapı, aynı süre. |
-| 41 | «Biri sıkışık, biri değil.» | 2:06 | İki iç saat farklı hızda. |
-| 42 | «Bütün bunları tek cümleye sığdırayım.» | 2:09 | Özet kartı: benim özetim. |
-| 43 | «Hissettiğin bekleme, gerçek süreye» | 2:13 | Blok yığını: gerçek süre + 3 ek. |
-| 44 | «Bu üçünden biri azalırsa his de küçülüyor.» | 2:17 | Bir blok kalkınca yığın kısalır. |
-| 45 | «Şimdi tarafı değiştir.» | 2:20 | Kamera kapının öbür tarafına geçer. |
-| 46 | «İçerideki kişi kendi işiyle meşgul.» | 2:21 | İçerideki kişi siluet; saatsiz. |
-| 47 | «Üç hile de onun tarafında ters çalışıyor.» | 2:25 | Üç çıkartma ters dönmüş. |
-| 48 | «Bu yüzden biri» | 2:28 | İki farklı hüküm. |
-| 49 | «İkisi de yalan söylemiyor.» | 2:32 | İki iç saat, iki doğru okuma. |
-| 50 | «Üç hileye üç karşılık var.» | 2:35 | Kapanış: üç çözüm kartı. |
-| 51 | «Beş dakikaya kadar beklerim» | 2:38 | Kendi koyduğun tavan. |
-| 52 | «İkincisi: saatten gözünü ayır» | 2:42 | Çözüm 2. |
-| 53 | «Üçüncüsü: acelen gerçekten büyükse» | 2:44 | Çözüm 3: başka kapı. |
-| 54 | «Bir dahaki sefere kapının önünde» | 2:49 | Final: hatırlatma. |
-| 55 | «tik tak eden şey kapının arkasında değil.» | 2:53 | Son görüntü: saat kapıda değil, içeride. |
+| 5 | «Bu his, saatinin bozuk olmasından gelmiyor.» | 0:13 | Saat bozuk değil; doğru çalışıyor. |
+| 6 | «Beynin bu bekleyişi üç ayrı yoldan uzatıyor.» | 0:15 | Üç ayrı neden olacağını duyur; adlarını henüz açma. |
+| 7 | «İlk hile kapının kendisi.» | 0:22 | Birinci neden: kapı. Rakam 1 yanar. |
+| 8 | «Bankada numara aldığında» | 0:26 | Bilgi veren bekleme örneği. |
+| 9 | «Burada elinde sıfır bilgi var.» | 0:29 | Aynı kişi, bilgisiz kapı. |
+| 10 | «Bekleme psikolojisini inceleyen David Maister» | 0:31 | Atıf: eski bir makale (portre yok). |
+| 11 | «Süresi bilinmeyen bekleme, süresi bilinenden uzun hissedilir.» | 0:35 | İki bekleme çubuğu: bilinen kısa, bilinmeyen uzun. |
+| 12 | «Nedeni açıklanmayan bekleme de açıklanandan uzun gelir.» | 0:39 | Açıklamalı ve açıklamasız kapı. |
+| 13 | «Kapının arkası ikisini birden yapıyor» | 0:42 | Kapı hem süre hem açıklama vermiyor. |
+| 14 | «İki durumu yan yana koy.» | 0:45 | Eş koşullu karşılaştırma kurulur: iki kapı, iki Bekleyen. |
+| 15 | «Gerçek süre ikisinde de üç dakika olsun.» | 0:51 | İki kronometre aynı süreyi gösterir. |
+| 16 | «Birincisinde "bir şey değil" dersin» | 0:54 | Sol kişi sakin. |
+| 17 | «İkincisinde her saniye aynı soruyu açar» | 0:56 | Sağ kişi gergin, iki soru. |
+| 18 | «Beklemeyi uzatan şey süre değil, o soru.» | 1:01 | Suçlu süre değil soru. |
+| 19 | «Bir de sıra meselesi var.» | 1:03 | Yeni bakış: sıra. |
+| 20 | «Kuyrukta kimin önce geldiği görünür.» | 1:05 | Karşılaştırma: kuyrukta sıra görünür. |
+| 21 | «Tuvalet kapısında çoğu zaman görünmez.» | 1:07 | Karşılaştırma: kapıda sıra belirsiz. |
+| 22 | «Maister'in listesinde bunun da adı var» | 1:13 | Madde kartı: haksız bekleme. |
+| 23 | «İkinci hile senin yaptığın şey: saate bakmak.» | 1:19 | İkinci neden: saat. Rakam 2 yanar. |
+| 24 | «Psikologlar Richard Block ve Dan Zakay'ın» | 1:22 | Model: dikkat kapısı. |
+| 25 | «Zamana ne kadar dikkat verirsen» | 1:26 | Kapı genişler, daha çok tik geçer. |
+| 26 | «Bir işle uğraşırken zamanı unutursun.» | 1:30 | Meşgul kişi. |
+| 27 | «Hiçbir işle uğraşmazken tek iş kalır: dakikayı saymak.» | 1:32 | Boş eller, dev saat. |
+| 28 | «İngilizcede buna» | 1:36 | Deyim: izlenen tencere. |
+| 29 | «Bu yüzden telefonda başka bir şeye bakmak işe yarıyor.» | 1:39 | Çözüm 1: dikkat başka yere. |
+| 30 | «Süre değişmiyor.» | 1:41 | Süre aynı kalır, saymak biter. |
+| 31 | «Bekleme araştırmalarında tekrar eden bir bulgu bu» | 1:44 | Meşgul zaman kısa akar. |
+| 32 | «Bir mesaja cevap yaz» | 1:49 | Üç küçük eylem. |
+| 33 | «Üçüncü hile en sinsisi: acelen.» | 1:57 | Üçüncü neden: acele. Rakam 3 yanar. |
+| 34 | «Sıkışıkken vücudun bir tür alarm durumuna geçer.» | 1:59 | Alarm durumu. |
+| 35 | «Korku, heyecan, rahatsızlık gibi» | 2:02 | İç saat hızlanır. |
+| 36 | «Psikolog Sylvie Droit-Volet'nin deneylerinde» | 2:06 | Temsili laboratuvar. |
+| 37 | «İç saat hızlanınca» | 2:13 | Dışarı 1 sn, içeride çok tik. |
+| 38 | «Bu deneyler tuvalet kapısında yapılmadı.» | 2:18 | Net sınır: deney laboratuvarda, kapıda değil. |
+| 39 | «Ama mekanizma aynı.» | 2:23 | Kesikli çizgi tamamlanır. |
+| 40 | «Aynı kapının önünde aynı doksan saniyeyi bekleyen iki kişiyi düşün.» | 2:24 | İki kişi, aynı kapı, aynı süre. |
+| 41 | «Biri sıkışık, biri değil.» | 2:28 | İki iç saat farklı hızda. |
+| 42 | «Bütün bunları tek cümleye sığdırayım.» | 2:32 | Özet kartı: benim özetim. |
+| 43 | «Hissettiğin bekleme, gerçek süreye» | 2:36 | Blok yığını: gerçek süre + 3 ek. |
+| 44 | «Bu üçünden biri azalırsa his de küçülüyor.» | 2:42 | Bir blok kalkınca yığın kısalır. |
+| 45 | «Şimdi tarafı değiştir.» | 2:45 | Kamera kapının öbür tarafına geçer. |
+| 46 | «İçerideki kişi kendi işiyle meşgul.» | 2:46 | İçerideki kişi siluet; saatsiz. |
+| 47 | «Üç hile de onun tarafında ters çalışıyor.» | 2:52 | Üç çıkartma ters dönmüş. |
+| 48 | «Bu yüzden biri» | 2:54 | İki farklı hüküm. |
+| 49 | «İkisi de yalan söylemiyor.» | 2:58 | İki iç saat, iki doğru okuma. |
+| 50 | «Üç hileye üç karşılık var.» | 3:01 | Kapanış: üç çözüm kartı. |
+| 51 | «Beş dakikaya kadar beklerim» | 3:05 | Kendi koyduğun tavan. |
+| 52 | «İkincisi: saatten gözünü ayır» | 3:08 | Çözüm 2. |
+| 53 | «Üçüncüsü: acelen gerçekten büyükse» | 3:11 | Çözüm 3: başka kapı. |
+| 54 | «Bir dahaki sefere kapının önünde» | 3:18 | Final: hatırlatma. |
+| 55 | «tik tak eden şey kapının arkasında değil.» | 3:22 | Son görüntü: saat kapıda değil, içeride. |
 
 ## Promptlar (tek başına kopyalanabilir)
 
