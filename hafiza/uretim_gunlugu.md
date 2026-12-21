@@ -23,3 +23,4 @@
 - 2026-12-20 · tuvalet-bekleme-16x9: SFX eklendi (≈60 olay + 7 döngü, sentezlenmiş). `uretim/tuvalet-bekleme-16x9/sfx.json`. Dinleme testi yapılmadı. Shorts (9:16, 48 sn) denemesi kullanıcı isteğiyle iptal edildi; yerelde yalnız metin/ses var.
 - 2026-12-20 · analiz/04_sfx.md: 3 referans videodan SFX ölçümü (aday kurallar S1–S4, talimatlar/Sfx.md bölüm 7).
 - 2026-12-21 · anlatici-deneme-16x9: 10 sn biçim denemesi (anlatıcı + arka plan + araya görsel). Onay bekliyor.
+- 2026-12-21 · TTS varsayılanı eleven_v3 (kararlılık .5, 128 kbps) yapıldı; mevcut videolar yeniden seslendirilmedi.

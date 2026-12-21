@@ -39,3 +39,9 @@
 
 ## Biçim denemesi: anlatıcı + hareketli arka plan + araya dış görsel (2026-12-21)
 - Kullanıcı fikri: ekranda konuşan anlatıcı karakter, hareketli arka plan, arada dış görsel girer ve üstüne fikir animasyonu (çember, alt çizgi, etiket) biner. 10 sn deneme: `uretim/anlatici-deneme-16x9/` (karakter = mavi kazaklı, ağzı kelime zamanına bağlı). Dış görsel şimdilik yer tutucu çizim; ağ Wikimedia/Unsplash'e kapalı, kullanıcı görsel yükleyebilir. Kullanıcı onayı bekleniyor.
+
+## Ses ayarı (kullanıcı kararı, 2026-12-21)
+- Eski ayar (eleven_multilingual_v2, 64 kbps, hız 1.08, stabilite .5) «robot gibi» bulundu. Üç ayar denendi; kullanıcı **B'yi seçti**: `eleven_v3`, kararlılık 0.5 (doğal), 128 kbps, ses CPS2 (Ramazan). Varsayılan oldu (`araclar/tts_elevenlabs.py`).
+- v3'te hız (speed) ayarı yok → süre kelime sayısından tahmin edilemez; sahneler yine kelime hizalamasına bağlanır. Aynı metin v2'ye göre ≈%20 daha uzun sürdü (10,6 sn vs 8,6 sn).
+- v3 ile uzun metin (3 dk) henüz denenmedi: karakter sınırı ve ton dalgalanması olabilir; uzun metni bölümlere bölerek üret ve birleştir.
+- Mevcut MP4'ler (tuvalet 3:27) eski ayarla seslendirilmiş durumda.
