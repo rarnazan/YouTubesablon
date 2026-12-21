@@ -23,3 +23,7 @@
 - ElevenLabs anahtarı `sound_generation` iznine sahip değil (401). Efektler `araclar/sfx_uret.py` ile numpy'dan sentezlenir; olaylar klibin `sfx.json` dosyasında (`events`: [sn, tür, kazanç], `loops`: tik-tak/kalp atışı). Türler: tick tock swish pop ding bip clunk blip thump lubdub riser chime.
 - Çalıştır: `python3 araclar/sfx_uret.py <sfx.json> <voice.mp3> <video.mp4> <çıktı.mp4>` — video yeniden kodlanmaz, yalnız ses karışımı değişir (saniyeler sürer).
 - SFX kazançları sese göre düşük tutulur (SFX ort. ≈ −37 dB, ses ≈ −15 dB). Dinlenerek ayarlanmadı; kullanıcı geri bildirimine göre kazanç/tür değiştir.
+
+## Uzun metin sesi (`araclar/tts_uzun.py`, 2026-12-21)
+- Uzun metni ≤800 karakterlik bölümlere ayırır, aynı ayar+seed ile üretir, bölümleri LUFS (-16) ve konuşma hızı (kelime/sn) bakımından eşitler (atempo ±%12 sınırlı), 0,35 sn arayla birleştirir; birleşik `words.json` verir. Ölçü (tuvalet metni, v3): ham hız bölümler arasında 1,87–2,24 kelime/sn (±%9), seviye -14,5…-15,3 LUFS; eşitlemeden sonra hız 2,08–2,16, seviye -15,9…-16,5.
+- v3 doğal hızı ≈2,12 kelime/sn → 511 kelime = 4:04 (eski v2 1,08 hızıyla 3:26). Süre kısıtı varsa metni kısalt; hızı model dışından zorlama.

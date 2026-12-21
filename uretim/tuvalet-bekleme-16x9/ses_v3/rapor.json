@@ -1,0 +1,77 @@
+{
+ "hedef_hiz": 2.12,
+ "bolumler": [
+  {
+   "i": 0,
+   "chars": 588,
+   "kelime": 85,
+   "baslangic": 0.0,
+   "bitis": 39.36,
+   "hiz": 2.16,
+   "lufs": -15.2,
+   "tempo": 1.0,
+   "sure": 39.36,
+   "lufs_sonra": -16.0
+  },
+  {
+   "i": 1,
+   "chars": 563,
+   "kelime": 81,
+   "baslangic": 0.0,
+   "bitis": 39.28,
+   "hiz": 2.062,
+   "lufs": -14.6,
+   "tempo": 1.028,
+   "sure": 38.21,
+   "lufs_sonra": -15.9
+  },
+  {
+   "i": 2,
+   "chars": 550,
+   "kelime": 78,
+   "baslangic": 0.0,
+   "bitis": 34.96,
+   "hiz": 2.231,
+   "lufs": -14.5,
+   "tempo": 0.95,
+   "sure": 36.77,
+   "lufs_sonra": -16.2
+  },
+  {
+   "i": 3,
+   "chars": 733,
+   "kelime": 98,
+   "baslangic": 0.0,
+   "bitis": 52.56,
+   "hiz": 1.865,
+   "lufs": -14.5,
+   "tempo": 1.12,
+   "sure": 46.94,
+   "lufs_sonra": -16.4
+  },
+  {
+   "i": 4,
+   "chars": 753,
+   "kelime": 108,
+   "baslangic": 0.0,
+   "bitis": 51.92,
+   "hiz": 2.08,
+   "lufs": -14.6,
+   "tempo": 1.0,
+   "sure": 51.92,
+   "lufs_sonra": -16.0
+  },
+  {
+   "i": 5,
+   "chars": 406,
+   "kelime": 61,
+   "baslangic": 0.0,
+   "bitis": 27.2,
+   "hiz": 2.243,
+   "lufs": -15.3,
+   "tempo": 0.945,
+   "sure": 28.77,
+   "lufs_sonra": -16.5
+  }
+ ]
+}
