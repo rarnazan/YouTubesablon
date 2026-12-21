@@ -25,3 +25,4 @@
 - 2026-12-21 · anlatici-deneme-16x9: 10 sn biçim denemesi (anlatıcı + arka plan + araya görsel). Onay bekliyor.
 - 2026-12-21 · TTS varsayılanı eleven_v3 (kararlılık .5, 128 kbps) yapıldı; mevcut videolar yeniden seslendirilmedi.
 - 2026-12-21 · tuvalet-bekleme-16x9: v3 sesle yeniden hizalandı (plan.json, data.js, sfx.json) ve render edildi: 4:05 sesli+SFX MP4 (14,9 MB, repoda yok).
+- 2026-12-21 · Ses motoru kararı: ElevenLabs (v3). Yerel klon/Piper yedek araç olarak kaldı.

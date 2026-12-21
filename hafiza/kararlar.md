@@ -49,3 +49,6 @@
 ## Tuvalet videosu yeni ses (2026-12-21)
 - Kullanıcı v3 sesini «iyi» buldu. Video yeni sesle yeniden hizalandı/render edildi: 4:05 (önceden 3:27). Süre kısaltma kararı bekliyor (metin ≈100 kelime kısaltılabilir). Bölüm zamanları: 0:00, 0:28, 1:36, 2:20, 3:14, 3:34 (`yayin.md`).
 - Yeni ses ve words.json `ses/` altında; render panelinde kayıt `renders/tuvalet-v3-ses-16x9`.
+
+## Ses motoru (kullanıcı kararı, 2026-12-21)
+- Yerel/ücretsiz alternatifler denendi (Piper: ticari değil; Chatterbox klon: yavaş, hız oynak). Kullanıcı **ElevenLabs ile devam** dedi. Varsayılan: `araclar/tts_elevenlabs.py` (eleven_v3, CPS2 Ramazan, 128 kbps); uzun metinde `tts_uzun.py`. `tts_yerel.py` ve `tts_klon.py` yedek olarak durur, kullanılmaz.
