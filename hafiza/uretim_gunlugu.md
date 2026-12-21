@@ -28,3 +28,4 @@
 - 2026-12-21 · Ses motoru kararı: ElevenLabs (v3). Yerel klon/Piper yedek araç olarak kaldı.
 - 2026-12-21 · Kullanıcı isteğiyle videolar repoya eklendi (tuvalet v3 sesli+SFX 14,9 MB, anlatıcı denemesi 0,9 MB). Üçüncü taraf transkript/kare, ses referansı ve model ağırlıkları repo herkese açık olduğu için eklenmedi.
 - 2026-12-21 · kumanda-pil-16x9: konu «pil bitmişken kumanda neden yeniden çalışır» · metin yazıldı (≈2:30), onay bekliyor; açı: arıza teşhisi (pil/temas/pad), kamera testi. Önceki tuvalet videosundan farklı yapı (3 hile değil).
+- 2026-12-21 · kumanda-pil-16x9: metin onaylandı, görsel plan çıkarıldı (49 sahne, süreler taslak ≈2:28; plan_build.py). Ses/Canvas bekliyor.

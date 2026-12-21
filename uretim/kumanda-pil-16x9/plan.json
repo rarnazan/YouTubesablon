@@ -1,0 +1,443 @@
+[
+ {
+  "sahne": 1,
+  "baslangic": "Kumandaya basıyorsun, televizyon kıpırdamıyor.",
+  "is": "Mekânı ve sorunu kur; çözüm ipucu yok.",
+  "prompt": "Oturma odasında kanepede oturan Kumandacı: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, nokta gözlü sade bir yetişkin figür, elinde Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere, televizyona doğrultmuş. Televizyon: düz ekranlı, koyu çerçeveli, ince ayaklı sade televizyon; kapalıyken ekran koyu gri, sol altta küçük kırmızı bekleme ışığı, ekran kapalı. Geniş kadraj, kanepe ve sade bir halı. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 0.0,
+  "bitis_sn": 1.89
+ },
+ {
+  "sahne": 2,
+  "baslangic": "Tekrar basıyorsun, yine yok.",
+  "is": "Aynı tuş, aynı sonuç: ikinci deneme.",
+  "prompt": "Yakın plan: bir başparmak Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere üzerindeki güç tuşuna basıyor; tuşun çevresinde ince bir basma halkası. Arkada bulanık, kapalı televizyon. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 1.89,
+  "bitis_sn": 3.77
+ },
+ {
+  "sahne": 3,
+  "baslangic": "Pilleri çıkarıp yerinde çeviriyorsun",
+  "is": "Tanıdık hareket: pili yerinde çevirmek.",
+  "prompt": "Yakın plan: açık pil bölmeli Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere; bir el pili yerinde çeviriyor, pilin üstünde kıvrık bir dönme oku. Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti, iki adet. Başka ayrıntı yok. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 3.77,
+  "bitis_sn": 5.66
+ },
+ {
+  "sahne": 4,
+  "baslangic": "aynı tuşa bir daha basıyorsun.",
+  "is": "Aynı tuş, üçüncü basış.",
+  "prompt": "Yakın plan: başparmak Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere üzerindeki aynı kırmızı güç tuşuna basıyor; tuşun çevresinde basma halkası. Arka plan bulanık. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 5.66,
+  "bitis_sn": 8.02
+ },
+ {
+  "sahne": 5,
+  "baslangic": "Televizyon açılıyor.",
+  "is": "Sonuç: televizyon çalışıyor.",
+  "prompt": "Televizyon: düz ekranlı, koyu çerçeveli, ince ayaklı sade televizyon; kapalıyken ekran koyu gri, sol altta küçük kırmızı bekleme ışığı, bu kez ekranı canlı ve renkli bir manzara çiziyor; önünde Kumandacı: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, nokta gözlü sade bir yetişkin figür şaşırmış, elinde Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere. Kanepe ve halı. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 8.02,
+  "bitis_sn": 8.96
+ },
+ {
+  "sahne": 6,
+  "baslangic": "Pil bitmişti.",
+  "is": "Pil «bitmiş» sanılıyor.",
+  "prompt": "Masada iki adet Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti; üzerlerinde kırmızı, boş pil simgesi ve çarpı. Yanında kapağı açık Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 8.96,
+  "bitis_sn": 9.91
+ },
+ {
+  "sahne": 7,
+  "baslangic": "Peki bitmiş bir pil",
+  "is": "Soru: neden çalıştı?",
+  "prompt": "Masada aynı iki pil ve Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere; üstlerinde büyük hardal sarısı bir «?» işareti, sade. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 9.91,
+  "bitis_sn": 13.51
+ },
+ {
+  "sahne": 8,
+  "baslangic": "Bazen pil tamamen boş değildir.",
+  "is": "Pil boş değil: yarı dolu gösterge.",
+  "prompt": "Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti, gövdesi yarı saydam; içinde alçak ama dolu bir seviye çizgisi. Kesit gösterimi temsilidir; seviye sayısı yazmaz. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 13.51,
+  "bitis_sn": 15.87
+ },
+ {
+  "sahne": 9,
+  "baslangic": "Yalnızca artık işini eskisi gibi yapamıyordur.",
+  "is": "Yeni ve yorulmuş pil karşılaştırması.",
+  "prompt": "Yan yana iki Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti: solda parlak, düzgün yeni; sağda soluk, hafif çizik, mat yorgun pil. Altlarında «yeni» ve «yorgun» etiketleri. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 15.87,
+  "bitis_sn": 18.7
+ },
+ {
+  "sahne": 10,
+  "baslangic": "Kumanda sürekli akım çekmez.",
+  "is": "Akım–zaman grafiği: çoğu zaman sıfıra yakın.",
+  "prompt": "Sade çizgi grafik: yatay eksen «zaman», dikey eksen «akım»; çizgi neredeyse yatay, düşük. Köşede küçük Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere. Grafik temsilidir; eksenlerde sayı ya da birim yok, yalnızca «zaman» ve «gerilim/akım» yazar. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 18.7,
+  "bitis_sn": 20.58
+ },
+ {
+  "sahne": 11,
+  "baslangic": "Tuşa bastığın anda, kızılötesi ışık için çok kısa ve güçlü bir akım darbesi ister.",
+  "is": "Basınca kısa, dar, yüksek akım darbesi.",
+  "prompt": "Aynı grafik; çizgide tek, dar ve yüksek bir tepe; yanında başparmak tuşa basıyor ve Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere ucunda mor-beyazımsı küçük bir ışık yanıyor. Grafik temsilidir; eksenlerde sayı ya da birim yok, yalnızca «zaman» ve «gerilim/akım» yazar. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 20.58,
+  "bitis_sn": 27.19
+ },
+ {
+  "sahne": 12,
+  "baslangic": "Yeni pil bunu rahatça verir.",
+  "is": "Yeni pil darbede gerilimi koruyor.",
+  "prompt": "Gerilim grafiği: düz, yüksek bir çizgi; darbe anında neredeyse hiç düşmüyor. Yanında parlak yeni Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti. Grafik temsilidir; eksenlerde sayı ya da birim yok, yalnızca «zaman» ve «gerilim/akım» yazar. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 27.19,
+  "bitis_sn": 29.55
+ },
+ {
+  "sahne": 13,
+  "baslangic": "Yaşlanmış pilin içi ise zamanla direnç kazanır.",
+  "is": "Yaşlı pilin içi: dar geçit.",
+  "prompt": "Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti kesiti: içinde sıkışmış, taneli, daralmış bir iç yol; yol üstünde küçük «direnç» etiketi. Temsilidir; gerçek iç yapı değil. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 29.55,
+  "bitis_sn": 32.85
+ },
+ {
+  "sahne": 14,
+  "baslangic": "Depoda su var ama boru daralmış gibi düşün.",
+  "is": "Benzetme: dolu depo, dar boru.",
+  "prompt": "Benzetme çizimi: dolu bir su deposu, altından ince bir boru çıkıyor ve ucunda kapalı bir musluk; üstte küçük «benzetme» etiketi. Sade, mavi su. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 32.85,
+  "bitis_sn": 36.62
+ },
+ {
+  "sahne": 15,
+  "baslangic": "Birden çok su isteyince akış zayıf kalıyor.",
+  "is": "Musluk açılınca ince bir akış.",
+  "prompt": "Aynı depo ve boru; musluk sonuna kadar açık ama ucundan yalnızca ince bir su çizgisi akıyor; yanında geniş, boş bir kova. «benzetme» etiketi. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 36.62,
+  "bitis_sn": 39.92
+ },
+ {
+  "sahne": 16,
+  "baslangic": "Pilin uçlarındaki gerilim o anda düşüyor.",
+  "is": "Gerilim darbe anında çöküyor.",
+  "prompt": "Gerilim grafiği: yüksek düz çizgi, darbe anında keskin bir çukur; çukurun altında kesikli, kırmızı bir «devrenin sınırı» çizgisi. Yanında yorgun Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti. Grafik temsilidir; eksenlerde sayı ya da birim yok, yalnızca «zaman» ve «gerilim/akım» yazar. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 39.92,
+  "bitis_sn": 42.75
+ },
+ {
+  "sahne": 17,
+  "baslangic": "Kumandanın devresi bu düşüşü görünce kendini sıfırlayabiliyor.",
+  "is": "Çukur sınırın altına inince devre sıfırlanıyor.",
+  "prompt": "Şema: küçük bir devre yongası, üzerinde dönen bir «sıfırla» oku; yanında aynı gerilim çukuru kırmızı sınırın altında. Temsili şema; gerçek devre değil. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 42.75,
+  "bitis_sn": 46.05
+ },
+ {
+  "sahne": 18,
+  "baslangic": "İşte «bastım, olmadı» dediğin an bu.",
+  "is": "Gündelik an: bastın, olmadı.",
+  "prompt": "Oturma odası: Kumandacı: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, nokta gözlü sade bir yetişkin figür kanepede, elinde Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere; kafasının üstünde konuşma balonu «bastım, olmadı». Televizyon: düz ekranlı, koyu çerçeveli, ince ayaklı sade televizyon; kapalıyken ekran koyu gri, sol altta küçük kırmızı bekleme ışığı, kapalı. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 46.05,
+  "bitis_sn": 49.18
+ },
+ {
+  "sahne": 19,
+  "baslangic": "Sonra pilleri çıkarıyorsun.",
+  "is": "Pilleri çıkarma.",
+  "prompt": "Yakın plan: bir el Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere içinden iki Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti çıkarıyor; pil bölmesi açık ve boş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 49.18,
+  "bitis_sn": 50.6
+ },
+ {
+  "sahne": 20,
+  "baslangic": "O birkaç saniyede pil dinleniyor.",
+  "is": "Pil dinleniyor: zaman geçiyor.",
+  "prompt": "Masada iki Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti, yanlarında ibreli saniye gösteren küçük bir saat; sakin, dingin kompozisyon. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 50.6,
+  "bitis_sn": 52.96
+ },
+ {
+  "sahne": 21,
+  "baslangic": "Yük altında yorulan pilin içindeki kimyasal dağılım biraz toparlanıyor",
+  "is": "İç dağılım toparlanıyor.",
+  "prompt": "Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti kesiti iki yan yana kare: solda taneciklerin bir uca yığıldığı «yorgun», sağda tanecikler daha dengeli yayılmış «dinlenmiş». Temsili; gerçek kimya şeması değil. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 52.96,
+  "bitis_sn": 57.2
+ },
+ {
+  "sahne": 22,
+  "baslangic": "ve gerilimi bir miktar yükseliyor.",
+  "is": "Gerilim biraz yükseliyor.",
+  "prompt": "Gerilim grafiği: düşük çizgi, «dinlenme» bölgesinde küçük bir basamakla biraz yükseliyor; sayı yok. Yanında Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti. Grafik temsilidir; eksenlerde sayı ya da birim yok, yalnızca «zaman» ve «gerilim/akım» yazar. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 57.2,
+  "bitis_sn": 59.56
+ },
+ {
+  "sahne": 23,
+  "baslangic": "Pillerde bilinen bir toparlanma etkisi bu.",
+  "is": "Terim kartı.",
+  "prompt": "Sade krem kart; ortada büyük, hardal sarısı vurgulu «toparlanma etkisi» yazısı ve altında küçük pil çizimi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 59.56,
+  "bitis_sn": 62.39
+ },
+ {
+  "sahne": 24,
+  "baslangic": "Süresi kısa, kazancı küçük.",
+  "is": "Toparlanma kısa ve küçük.",
+  "prompt": "Grafik: yükselen küçük bir tümsek, hemen ardından yeniden alçalan çizgi; tümsek üzerinde «kısa», «küçük» etiketleri. Grafik temsilidir; eksenlerde sayı ya da birim yok, yalnızca «zaman» ve «gerilim/akım» yazar. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 62.39,
+  "bitis_sn": 64.28
+ },
+ {
+  "sahne": 25,
+  "baslangic": "Kumanda o ilk darbeyi alacak kadar enerji buluyor.",
+  "is": "Toparlanan gerilim darbeyi sınırın üstünde geçiriyor.",
+  "prompt": "Grafik: darbe anında gerilim çukuru bu kez kırmızı sınırın üstünde kalıyor; yanında Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere ucunda mor-beyazımsı küçük ışık yanıyor. Grafik temsilidir; eksenlerde sayı ya da birim yok, yalnızca «zaman» ve «gerilim/akım» yazar. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 64.28,
+  "bitis_sn": 68.35
+ },
+ {
+  "sahne": 26,
+  "baslangic": "İkinci bir neden daha var.",
+  "is": "İkinci neden: temas (açıklama henüz yok).",
+  "prompt": "Açık pil bölmeli Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere yakın planı: pilin ucu ve metal yay çevresinde ince bir büyüteç halkası; başka ayrıntı yok. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 68.35,
+  "bitis_sn": 70.71
+ },
+ {
+  "sahne": 27,
+  "baslangic": "Pili yerinde çevirmek en çok onu çözüyor.",
+  "is": "Pili çevirmek: temasın yeri.",
+  "prompt": "Yakın plan: bir el Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti pilini bölmede çeviriyor; pil ucu ile yay temas noktasında küçük bir parlama. Çevirme oku. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 70.71,
+  "bitis_sn": 74.01
+ },
+ {
+  "sahne": 28,
+  "baslangic": "Pilin uçlarını ve kumandadaki yayları zamanla ince bir oksit tabakası kaplar.",
+  "is": "Oksit tabakası: mikroskop kesiti.",
+  "prompt": "Büyütülmüş kesit: parlak metal yay ucu ve pil ucu; yüzeylerde ince, mat gri-yeşil bir tabaka. «oksit tabakası» etiketi. Temsili büyütme; gerçek ölçek yok. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 74.01,
+  "bitis_sn": 79.2
+ },
+ {
+  "sahne": 29,
+  "baslangic": "Bu tabaka elektriği ya hiç geçirmez ya da çok az geçirir.",
+  "is": "Tabaka akımı tıkıyor.",
+  "prompt": "Aynı büyütülmüş kesit: yayın ucundan gelen kalın ok tabakaya çarpıp duruyor, yalnızca ince bir ok geçiyor. Sade, temsili. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 79.2,
+  "bitis_sn": 84.39
+ },
+ {
+  "sahne": 30,
+  "baslangic": "Pili çevirince yayın ucu o tabakayı kazıyor ve metale ulaşıyor.",
+  "is": "Kazıma: temiz metal ortaya çıkar.",
+  "prompt": "Aynı büyütülmüş kesit: yay ucu tabakayı kazıyor, altında parlak çıplak metal beliriyor; kalın ok artık geçiyor. Temsili büyütme. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 84.39,
+  "bitis_sn": 89.11
+ },
+ {
+  "sahne": 31,
+  "baslangic": "Bazen pilin kendisi hiç değişmemiştir.",
+  "is": "Pil aynı, değişen temas.",
+  "prompt": "Aynı Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti iki karede de aynı; sol karede kapalı yeşil «temas yok» ışığı, sağda yanıyor. Başlıkta «aynı pil». Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 89.11,
+  "bitis_sn": 91.47
+ },
+ {
+  "sahne": 32,
+  "baslangic": "Değişen yalnızca temastır.",
+  "is": "Vurgu: temas noktası.",
+  "prompt": "Yakın plan: pil ucu ile yay arasındaki temas noktası hardal sarısı bir halkayla vurgulanıyor; çevresi sönük. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 91.47,
+  "bitis_sn": 92.88
+ },
+ {
+  "sahne": 33,
+  "baslangic": "Pilin ucunda beyaz, kristal bir tabaka görürsen",
+  "is": "Sızıntı: beyaz kristal birikinti.",
+  "prompt": "Yakın plan: Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti üst ucunda küçük, beyaz, kristal gibi bir birikinti; çevresinde ince bir uyarı üçgeni. Temsili çizim. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 92.88,
+  "bitis_sn": 97.6
+ },
+ {
+  "sahne": 34,
+  "baslangic": "Çıplak elle dokunma, pili değiştir.",
+  "is": "Güvenlik: elle dokunma.",
+  "prompt": "İkiye bölünmüş kare: solda çıplak bir el kristalli pile uzanıyor, üstünde kırmızı çarpı; sağda eldivenli ya da kâğıt mendilli bir el yeni Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti tutuyor, yeşil onay. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 97.6,
+  "bitis_sn": 100.26
+ },
+ {
+  "sahne": 35,
+  "baslangic": "Hangisi olduğunu anlamak için telefonunun kamerasını kullan.",
+  "is": "Teşhis: telefon kamerası.",
+  "prompt": "Kumandacı: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, nokta gözlü sade bir yetişkin figür bir elinde telefon, diğerinde Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere; telefonun kamera uygulaması açık. Sade oda, ışık biraz loş. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 100.26,
+  "bitis_sn": 103.56
+ },
+ {
+  "sahne": 36,
+  "baslangic": "Kumandanın ucuna doğrult ve bir tuşa bas.",
+  "is": "Telefon kumanda ucuna doğrultulur.",
+  "prompt": "Yan görünüş: telefon kamerası Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere ucuna doğrultulmuş; başparmak bir tuşa basıyor. Telefon ekranı küçük, kumandanın ucunu gösteriyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 103.56,
+  "bitis_sn": 106.86
+ },
+ {
+  "sahne": 37,
+  "baslangic": "Çoğu telefonda kızılötesi ışık, mor-beyazımsı bir ışık olarak görünür.",
+  "is": "Ekranda mor-beyazımsı ışık.",
+  "prompt": "Telefon ekranının yakın planı: Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere ucunda parlak, mor-beyazımsı bir ışık noktası görünüyor; çevresi hafif ışıltılı. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 106.86,
+  "bitis_sn": 111.11
+ },
+ {
+  "sahne": 38,
+  "baslangic": "Bazı telefonlarda bu ışığı süzen bir filtre var.",
+  "is": "Filtreli telefon: ışık görünmüyor.",
+  "prompt": "Telefon ekranı yakın plan: Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere ucu görünüyor ama ışık yok; kamera lensinin önünde küçük bir «filtre» etiketi, ekranda yalnızca koyu uç. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 111.11,
+  "bitis_sn": 114.88
+ },
+ {
+  "sahne": 39,
+  "baslangic": "Hiç görünmüyorsa başka bir telefonla dene.",
+  "is": "Başka telefon: ışık görünüyor.",
+  "prompt": "Yan yana iki telefon, aynı Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere ucuna doğrultulmuş; soldaki ekranda ışık yok, sağdakinde mor-beyazımsı ışık parlıyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 114.88,
+  "bitis_sn": 117.71
+ },
+ {
+  "sahne": 40,
+  "baslangic": "Işık parlaksa kumanda iyi.",
+  "is": "Parlak ışık: kumanda iyi.",
+  "prompt": "Telefon ekranında parlak mor-beyazımsı ışık; yanında yeşil onay işareti ve Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 117.71,
+  "bitis_sn": 119.6
+ },
+ {
+  "sahne": 41,
+  "baslangic": "Sorun televizyonda ya da yöneltme açısındadır.",
+  "is": "Sorun başka yerde: yönelme.",
+  "prompt": "Oturma odası, yandan bakış: Kumandacı: yuvarlak yüzlü, kısa kahverengi saçlı, hardal sarısı kazaklı, lacivert pantolonlu, nokta gözlü sade bir yetişkin figür Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere kumandayı televizyon yerine kanepenin köşesine doğrultmuş; kumandadan çıkan ince ışık hattı televizyonu ıskalıyor. Televizyon: düz ekranlı, koyu çerçeveli, ince ayaklı sade televizyon; kapalıyken ekran koyu gri, sol altta küçük kırmızı bekleme ışığı. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 119.6,
+  "bitis_sn": 122.43
+ },
+ {
+  "sahne": 42,
+  "baslangic": "Işık sönükse ya da yalnızca bazı tuşlarda yoksa",
+  "is": "Sönük ışık ve tuş tuş farklı sonuç.",
+  "prompt": "İki panel: solda telefon ekranında çok sönük mor ışık; sağda Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere üzerindeki tuş ızgarası, bazı tuşlar için yanan, diğerleri için sönük küçük ışık ikonları. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 122.43,
+  "bitis_sn": 126.2
+ },
+ {
+  "sahne": 43,
+  "baslangic": "pil yorulmuştur veya tuşun altındaki pedin iletkenliği aşınmıştır.",
+  "is": "İki olası neden.",
+  "prompt": "İki panel: solda yorgun Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti; sağda kumanda tuşunun lastik pedinin kesiti, altındaki siyah iletken noktacık aşınmış, yıpranmış. Temsili kesit. Temsili çizimdir. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": true,
+  "baslangic_sn": 126.2,
+  "bitis_sn": 130.27
+ },
+ {
+  "sahne": 44,
+  "baslangic": "Bunların hiçbiri pili şarj etmiyor.",
+  "is": "Hile pili doldurmuyor.",
+  "prompt": "Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti yanında gösterge: seviye aynı; üzerinde çarpılı şimşek simgesi, «şarj yok» etiketi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 130.27,
+  "bitis_sn": 132.63
+ },
+ {
+  "sahne": 45,
+  "baslangic": "Çevirmek ya da dinlendirmek ona yalnızca biraz zaman kazandırır.",
+  "is": "Biraz zaman: küçük kum saati.",
+  "prompt": "Küçük bir kum saati ve yanında yorgun Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti; kum saatinin yalnızca üst kısmında az kum akıyor. «biraz zaman» etiketi. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 132.63,
+  "bitis_sn": 136.88
+ },
+ {
+  "sahne": 46,
+  "baslangic": "Aynı tuşa üçüncü kez basmak zorunda kalıyorsan",
+  "is": "Üçüncü basış: sabır tükeniyor.",
+  "prompt": "Yakın plan: başparmak Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere aynı tuşa basıyor; üç halka ve «3» rakamı. Arkada bulanık, kapalı televizyon. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 136.88,
+  "bitis_sn": 140.18
+ },
+ {
+  "sahne": 47,
+  "baslangic": "sıradaki iş bellidir: yeni pil.",
+  "is": "Çözüm: yeni pil.",
+  "prompt": "Bir el yeni, parlak iki Pil: ince silindir AAA pil, altın-kahverengi gövde, uçları gümüş gri, üstte küçük «+» işareti tutuyor; yanında açık pil bölmeli Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 140.18,
+  "bitis_sn": 142.54
+ },
+ {
+  "sahne": 48,
+  "baslangic": "Yenisini takmadan önce uçlara bir bak.",
+  "is": "Takmadan önce uçlara bak.",
+  "prompt": "Yakın plan: açık pil bölmeli Kumanda: koyu gri, ince, dikdörtgen, yuvarlatılmış köşeli televizyon kumandası; üstte küçük kırmızı güç tuşu, altında sıralı gri yuvarlak tuşlar; ucunda küçük mor-beyazımsı kızılötesi pencere üstünde bir büyüteç, yay ve pil yuvasının uçlarına bakıyor. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 142.54,
+  "bitis_sn": 145.37
+ },
+ {
+  "sahne": 49,
+  "baslangic": "Temiz, parlak ve kristalsiz olmalı.",
+  "is": "Final: temiz uçlar.",
+  "prompt": "Yakın plan: parlak, temiz metal yay ve pil ucu; yanında üç hardal sarısı onay işareti (temiz, parlak, kristalsiz) ve küçük ışıltılar. Sade, temiz son kare. Yatay 16:9, düz renkli hafif kâğıt dokulu vektör çizim, kalın koyu kontür; krem zemin, hardal sarısı vurgu, lacivert gölgeler; sade kadraj; alt üçte bir altyazı için boş.",
+  "temsili": false,
+  "baslangic_sn": 145.37,
+  "bitis_sn": 148.63
+ }
+]
