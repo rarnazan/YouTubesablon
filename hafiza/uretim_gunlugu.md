@@ -27,3 +27,4 @@
 - 2026-12-21 · tuvalet-bekleme-16x9: v3 sesle yeniden hizalandı (plan.json, data.js, sfx.json) ve render edildi: 4:05 sesli+SFX MP4 (14,9 MB, repoda yok).
 - 2026-12-21 · Ses motoru kararı: ElevenLabs (v3). Yerel klon/Piper yedek araç olarak kaldı.
 - 2026-12-21 · Kullanıcı isteğiyle videolar repoya eklendi (tuvalet v3 sesli+SFX 14,9 MB, anlatıcı denemesi 0,9 MB). Üçüncü taraf transkript/kare, ses referansı ve model ağırlıkları repo herkese açık olduğu için eklenmedi.
+- 2026-12-21 · kumanda-pil-16x9: konu «pil bitmişken kumanda neden yeniden çalışır» · metin yazıldı (≈2:30), onay bekliyor; açı: arıza teşhisi (pil/temas/pad), kamera testi. Önceki tuvalet videosundan farklı yapı (3 hile değil).
