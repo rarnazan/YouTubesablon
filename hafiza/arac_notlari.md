@@ -32,3 +32,8 @@
 - Piper (`pip install piper-tts`) + `girdi/piper/tr_TR-dfki-medium.onnx` (63 MB, git dışı; HuggingFace `rhasspy/piper-voices`). Çıktı ElevenLabs aracıyla aynı: `voice.mp3` + `words.json` (kelime zamanları cümle bazında kesin, cümle içi harf sayısına göre dağıtılmış ≈±0,15 sn).
 - **LİSANS UYARISI:** dfki sesinin veri seti CC BY-NC-SA 4.0 → ticari/gelirli kanalda KULLANMA. Taslak/önizleme için uygun. Türkçe'de ticari serbest, kaliteli ücretsiz TTS bulunamadı (Coqui XTTS ve MMS-TTS de ticari değil; edge-tts resmî değil ve bu ortamda sertifika hatası verdi).
 - Kalite: ElevenLabs v3'ten daha düz/yapay (kullanıcı dinleyip karar verecek). Örnek: aynı cümle 14,1 sn (hız 1.0), 13,1 sn (1.12).
+
+## Ücretsiz yerel Ramazan klonu (`araclar/tts_klon.py`, 2026-12-21)
+- Kullanıcının isteği: «benim sesim» ücretsiz/yerel. Chatterbox Multilingual (MIT, Türkçe var) ile referans kayıttan klon. Kurulum: python3.11 venv (`/home/user/clone/venv`), `uv pip install chatterbox-tts "setuptools<81"`; ağırlıklar huggingface.co'dan (≈3 GB). Referans: `girdi/ramazan_ref.wav` (git dışı; ElevenLabs örneğinden çıkarıldı → gerçek kayıtla daha iyi olur).
+- Hız: yalnız CPU, ≈6× gerçek zamandan yavaş (9,1 sn ses = 56 sn; 4 dk ≈ 25 dk). Çıktıya Perth filigranı gömülür (kapatma).
+- Eski `tts_yerel.py` (Piper) NC lisanslı olduğu için yalnız taslak; ticari kullanım için tts_klon.py tercih. Kalite karşılaştırması kullanıcı dinlemesine bağlı.
