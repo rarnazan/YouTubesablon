@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>Anlatıcı + arka plan + araya görsel · 10 sn deneme</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:search" content="Deneme: konuşan anlatıcı karakter, hareketli arka plan ve araya giren dış görsel üstüne fikir animasyonu (10 sn, Canvas 2D).">
+<style>body{margin:0;background:#f4efe8;font:15px system-ui,sans-serif;color:#2b2622}main{max-width:980px;margin:0 auto;padding:16px}canvas{width:100%;aspect-ratio:16/9;display:block;border-radius:8px;background:#000}button{font:inherit;padding:8px 16px;border:0;border-radius:8px;background:#b5483a;color:#fff;cursor:pointer}input{width:60%}.n{color:#6f655a;font-size:13px;margin-top:8px}</style></head><body><main>
+<h1 style="font-size:18px">Anlatıcı + hareketli arka plan + araya dış görsel · 10 sn deneme</h1>
+<canvas id="cv" width="1280" height="720"></canvas>
+<p><button id="p">▶ Oynat</button> <input type="range" id="s" min="0" max="1000" value="0"> <span id="tm">0.0</span> / 10.0 sn</p>
+<audio id="au" src="voice10.mp3" preload="auto"></audio>
+<p class="n">Sağdaki kart gerçek dış görselin <b>yer tutucusu</b> (temsili çizim). Fikir animasyonu (çember, alt çizgi, etiket) bunun üstüne biner. Anlatıcının ağzı kelime zamanlarına bağlı.</p>
+<script src="data.js"></script><script src="clip.js"></script><script src="deneme.js"></script>
+<script>const c=document.getElementById('cv').getContext('2d'),au=document.getElementById('au'),$=i=>document.getElementById(i);let t=0,pl=false,last=0;
+function draw(){renderAt(c,t);$('s').value=t/DUR*1000;$('tm').textContent=t.toFixed(1)}
+function tick(ts){if(pl){const dt=(ts-last)/1000;last=ts;t=au.paused||au.error?t+dt:au.currentTime;if(t>=DUR){t=DUR-.01;pl=false;au.pause();$('p').textContent='▶ Oynat'}draw()}requestAnimationFrame(tick)}
+$('p').onclick=()=>{if(pl){pl=false;au.pause();$('p').textContent='▶ Oynat'}else{if(t>=DUR-.05)t=0;au.currentTime=t;au.play().catch(()=>{});last=performance.now();pl=true;$('p').textContent='⏸ Duraklat'}};
+$('s').oninput=e=>{t=e.target.value/1000*DUR;au.currentTime=t;draw()};draw();requestAnimationFrame(tick);</script></main></body></html>

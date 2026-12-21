@@ -36,3 +36,6 @@
 
 ## SFX (kullanıcı geri bildirimi, 2026-12-20)
 - İlk render'da ses efekti yoktu; kullanıcı «eksik: sfx» dedi. Bundan sonra her klipte SFX bulunur: sahne geçişi, sayı/çıkartma, saat tik-taki, gerilim vb. (`sfx.json` + `araclar/sfx_uret.py`). Müzik hâlâ yok (istenmedi).
+
+## Biçim denemesi: anlatıcı + hareketli arka plan + araya dış görsel (2026-12-21)
+- Kullanıcı fikri: ekranda konuşan anlatıcı karakter, hareketli arka plan, arada dış görsel girer ve üstüne fikir animasyonu (çember, alt çizgi, etiket) biner. 10 sn deneme: `uretim/anlatici-deneme-16x9/` (karakter = mavi kazaklı, ağzı kelime zamanına bağlı). Dış görsel şimdilik yer tutucu çizim; ağ Wikimedia/Unsplash'e kapalı, kullanıcı görsel yükleyebilir. Kullanıcı onayı bekleniyor.
