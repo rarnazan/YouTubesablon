@@ -52,3 +52,4 @@
 
 ## Ses motoru (kullanıcı kararı, 2026-12-21)
 - Yerel/ücretsiz alternatifler denendi (Piper: ticari değil; Chatterbox klon: yavaş, hız oynak). Kullanıcı **ElevenLabs ile devam** dedi. Varsayılan: `araclar/tts_elevenlabs.py` (eleven_v3, CPS2 Ramazan, 128 kbps); uzun metinde `tts_uzun.py`. `tts_yerel.py` ve `tts_klon.py` yedek olarak durur, kullanılmaz.
+- Ses hızı tercihi (2026-12-21): kullanıcı ElevenLabs v3 sesini fazla hızlı bulursa «sondaki bölümün hızı» (≈2,1 kelime/sn) hedeflenir; tts_uzun çıktısı atempo ile yavaşlatılıp words.json aynı oranda ölçeklenir.

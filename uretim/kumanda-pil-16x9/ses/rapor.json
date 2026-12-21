@@ -1,0 +1,41 @@
+{
+ "hedef_hiz": 2.211,
+ "bolumler": [
+  {
+   "i": 0,
+   "chars": 726,
+   "kelime": 103,
+   "baslangic": 0.0,
+   "bitis": 46.24,
+   "hiz": 2.228,
+   "lufs": -14.7,
+   "tempo": 1.0,
+   "sure": 46.24,
+   "lufs_sonra": -16.0
+  },
+  {
+   "i": 1,
+   "chars": 729,
+   "kelime": 107,
+   "baslangic": 0.0,
+   "bitis": 48.4,
+   "hiz": 2.211,
+   "lufs": -15.3,
+   "tempo": 1.0,
+   "sure": 48.4,
+   "lufs_sonra": -16.0
+  },
+  {
+   "i": 2,
+   "chars": 712,
+   "kelime": 100,
+   "baslangic": 0.0,
+   "bitis": 47.44,
+   "hiz": 2.108,
+   "lufs": -14.8,
+   "tempo": 1.049,
+   "sure": 45.23,
+   "lufs_sonra": -16.3
+  }
+ ]
+}
