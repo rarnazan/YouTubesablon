@@ -27,3 +27,8 @@
 ## Uzun metin sesi (`araclar/tts_uzun.py`, 2026-12-21)
 - Uzun metni ≤800 karakterlik bölümlere ayırır, aynı ayar+seed ile üretir, bölümleri LUFS (-16) ve konuşma hızı (kelime/sn) bakımından eşitler (atempo ±%12 sınırlı), 0,35 sn arayla birleştirir; birleşik `words.json` verir. Ölçü (tuvalet metni, v3): ham hız bölümler arasında 1,87–2,24 kelime/sn (±%9), seviye -14,5…-15,3 LUFS; eşitlemeden sonra hız 2,08–2,16, seviye -15,9…-16,5.
 - v3 doğal hızı ≈2,12 kelime/sn → 511 kelime = 4:04 (eski v2 1,08 hızıyla 3:26). Süre kısıtı varsa metni kısalt; hızı model dışından zorlama.
+
+## Ücretsiz yerel TTS (`araclar/tts_yerel.py`, 2026-12-21)
+- Piper (`pip install piper-tts`) + `girdi/piper/tr_TR-dfki-medium.onnx` (63 MB, git dışı; HuggingFace `rhasspy/piper-voices`). Çıktı ElevenLabs aracıyla aynı: `voice.mp3` + `words.json` (kelime zamanları cümle bazında kesin, cümle içi harf sayısına göre dağıtılmış ≈±0,15 sn).
+- **LİSANS UYARISI:** dfki sesinin veri seti CC BY-NC-SA 4.0 → ticari/gelirli kanalda KULLANMA. Taslak/önizleme için uygun. Türkçe'de ticari serbest, kaliteli ücretsiz TTS bulunamadı (Coqui XTTS ve MMS-TTS de ticari değil; edge-tts resmî değil ve bu ortamda sertifika hatası verdi).
+- Kalite: ElevenLabs v3'ten daha düz/yapay (kullanıcı dinleyip karar verecek). Örnek: aynı cümle 14,1 sn (hız 1.0), 13,1 sn (1.12).
