@@ -10,11 +10,11 @@ Sonunda kapının önünde daha sakin beklemek için üç somut yol var.
 
 BÖLÜMLER
 0:00 Kapının önündesin
-0:22 1. hile: Kapı bilgi vermez
-1:19 2. hile: Saate bakmak
-1:57 3. hile: Acele
-2:45 Kapının öbür tarafı
-3:01 Ne yapmalı?
+0:28 1. hile: Kapı bilgi vermez
+1:36 2. hile: Saate bakmak
+2:20 3. hile: Acele
+3:14 Kapının öbür tarafı
+3:34 Ne yapmalı?
 
 VİDEODA ADI GEÇEN ARAŞTIRMACILAR
 David Maister (bekleme psikolojisi), Richard Block ve Dan Zakay (dikkat kapısı modeli), Sylvie Droit-Volet (duygu ve zaman algısı).

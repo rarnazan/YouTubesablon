@@ -45,3 +45,7 @@
 - v3'te hız (speed) ayarı yok → süre kelime sayısından tahmin edilemez; sahneler yine kelime hizalamasına bağlanır. Aynı metin v2'ye göre ≈%20 daha uzun sürdü (10,6 sn vs 8,6 sn).
 - v3 ile uzun metin (3 dk) henüz denenmedi: karakter sınırı ve ton dalgalanması olabilir; uzun metni bölümlere bölerek üret ve birleştir.
 - Mevcut MP4'ler (tuvalet 3:27) eski ayarla seslendirilmiş durumda.
+
+## Tuvalet videosu yeni ses (2026-12-21)
+- Kullanıcı v3 sesini «iyi» buldu. Video yeni sesle yeniden hizalandı/render edildi: 4:05 (önceden 3:27). Süre kısaltma kararı bekliyor (metin ≈100 kelime kısaltılabilir). Bölüm zamanları: 0:00, 0:28, 1:36, 2:20, 3:14, 3:34 (`yayin.md`).
+- Yeni ses ve words.json `ses/` altında; render panelinde kayıt `renders/tuvalet-v3-ses-16x9`.
